@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="사진">
+        	<span>독일의 통일 이야기</span>
+        </div>
+        <div data-skill="slide" data-type="simple" data-ui="h:670 mt:10">
+        	<div data-slide="">
+                <!--퀴즈-->
+                <div data-ui="P:r center mt:30">
+                    
+                    <img src="res/img-1.png" data-ui="w:550" />
+                    <p data-ui="Fs:26 LH:50 Ti:20 P:a x:557 y:442 w:468 Fc:#fff">독일은 분단 당시 동독과 서독의 갈등이 심했다. 그러나 사람들의 활발한 교류와 협력으로 1990년에 통일을 이루어 냈다. 통일을 하면서 많은 비용이 들어가자 경제적 위기가 찾아왔다.</p>
+                    <!--[팝업]
+                    -data-mode="zoom|image|video|view"
+                    -data-src에 보여질 이미지 주소
+                    -data-title 팝업에 텍스트 추가 시 사용
+                    -->
+                    <div data-skill="popup" 
+                        data-mode="zoom" 
+                        data-src="res/img-1-1.jpg"
+                        data-title=""
+                        data-ui="x:985">
+                    </div>
+                </div>
+            </div>
+
+            <div data-slide="">
+                <!--퀴즈-->
+                <div data-ui="P:r center mt:30">
+                    
+                    <img src="res/img-2.png" data-ui="w:550" />
+                    <p data-ui="Fs:26 LH:50 Ti:20 P:a x:535 y:511 w:485 Fc:#fff">하지만 영토가 넓어지고 인구가 많아졌으며 동독의 풍부한 자원이 경제 발전의 큰 힘이 되었다. 또한 분단국가라는 위험이 사라지면서 독일은 유럽의 중심 국가가 되었다.</p>
+                    <p data-ui="Fs:25 P:a x:1062 y:718">(통일부, 2021)</p>
+                    <!--[팝업]
+                    -data-mode="zoom|image|video|view"
+                    -data-src에 보여질 이미지 주소
+                    -data-title 팝업에 텍스트 추가 시 사용
+                    -->
+                    <div data-skill="popup" 
+                        data-mode="zoom" 
+                        data-src="res/img-2-1.png"
+                        data-title=""
+                        data-ui="x:985">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

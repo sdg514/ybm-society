@@ -1,0 +1,12 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-note="r-1"], [data-note="r-2"], [data-note="r-3"], [data-note="r-4"], [data-note="r-5"], [data-note="r-6"], [data-note="r-7"], [data-note="r-8"], [data-note="r-9"]{
+    font-size: 65px;
+    line-height: 90px;
+}
+
+[data-note="r-1"]:before, [data-note="r-2"]:before, [data-note="r-3"]:before, [data-note="r-4"]:before, [data-note="r-5"]:before, [data-note="r-6"]:before, [data-note="r-7"]:before, [data-note="r-8"]:before, [data-note="r-9"]:before{
+    top:18px;
+}

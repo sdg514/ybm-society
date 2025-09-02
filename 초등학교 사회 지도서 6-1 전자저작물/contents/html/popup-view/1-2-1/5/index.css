@@ -1,0 +1,9 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-design="핵심 용어"] [data-skill="radio"] li{
+    width: 280px;
+    font-size: 35px;
+    line-height: 125px;
+}

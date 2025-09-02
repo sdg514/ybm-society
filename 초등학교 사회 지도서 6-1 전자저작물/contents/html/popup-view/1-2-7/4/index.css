@@ -1,0 +1,36 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-skill="mind"][data-max="4"] [data-mind-body][data-skill="tab"]>.tab-head{
+    left: -440px;
+}
+
+
+[data-lesson="1"] [data-word="10"]:after,
+[data-lesson="1"] [data-word="11"]:after{
+    background-color: #007a64;
+}
+
+[data-word="10"]:after {
+    content: '10';
+}
+
+[data-word="11"]:after {
+    content: '11';
+}
+
+[data-word="10"]:after, [data-word="11"]:after{
+    display: inline-block;
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    width: 28px;
+    height: 28px;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    background-color: #b14001;
+    border-radius: 20px;
+    color: #fff;
+}

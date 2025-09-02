@@ -1,0 +1,291 @@
+#content{
+	width:1920px; height:1080px;
+}
+
+#download{
+	position:absolute;
+	left:112px; top:200px;
+}
+	#download [data-btn]{
+		width:216px; height:58px;
+		position: absolute;
+	}
+		#download [data-btn="all"]{
+			background-image: url('./../ui/btns/btn-download-all.png');
+		}
+		#download [data-btn="select"]{
+			left:226px;
+			background-image: url('./../ui/btns/btn-download-select.png');
+		}
+#view{
+	position:absolute;
+	left: 119px;
+    top: 387px;
+    width: 1682px;
+    height: 636px;
+	background-image:url('res/bg-step.png');
+}
+	#view>#common{
+		position:absolute; z-index:10;
+		width:100%; height:0px;
+		left:840px; top:338px;
+	}
+		#view>#common>li{
+			position:relative;
+			float:left;
+			height:77.5px;
+			margin-left:1px;
+		}
+		#view>#common>li>p{
+			position:relative;
+			width:68px; height:100%;
+			left:50%;transform:translateX(-50%);
+		}
+			#view>#common>li:nth-child(1){
+				width:97px;
+			}
+			#view>#common>li:nth-child(2){
+				margin-left:196px;
+				width:96px;
+			}
+			#view>#common>li:nth-child(3){
+				
+				width:96px;
+			}
+			#view>#common>li:nth-child(4){
+				margin-left:166px;
+				width:94px;
+			}
+				
+	#view>#list{
+		position: absolute;
+	    left: 0px;
+	    top: 153px;
+	    width: 1682px;
+	    height: 486px;
+	}
+		#view>#list>li{
+			margin-top:1px;
+			width:100%; height:60px;
+		}
+			#view>#list>li>div{
+				position:relative;
+				float:left;
+				height:100%;
+				margin-left:1px;
+			}
+				#view>#list>li>div>p{
+					position:relative;
+					width:70px; height:100%;
+					left:50%;transform:translateX(-50%);
+				}
+			#view>#list>li>div:nth-child(1){
+				width:560px;
+			}
+				#view>#list>li>div:nth-child(1)>p{
+					margin-left:1%;
+					width:98%;
+					line-height:56px;
+					font-size:15px;
+                    letter-spacing: -1px;
+				}
+			#view>#list>li>div:nth-child(2){
+				width:139px;
+			}
+			#view>#list>li>div:nth-child(3){
+				width:138px;
+			}
+			#view>#list>li>div:nth-child(4){
+				margin-left:96px;
+				width:100px;
+			}
+			#view>#list>li>div:nth-child(5){
+				width:96px;
+			}
+			#view>#list>li>div:nth-child(6){
+				margin-left:194px;
+				width:165px;
+			}
+			#view>#list>li>div:nth-child(7){
+				margin-left:94px;
+				width:96px;
+			}
+		
+		#view [data-btn="checkbox"]{
+			position:absolute; 
+			left:0px; top:20px;
+			width:22px; height:22px;
+			border:2px solid rgb(179, 179, 179);
+			border-radius: 5px;
+			background-color: rgb(255, 255, 255); 
+		}
+			#view [data-btn="checkbox"].switch:after{
+				content:'';
+				display:inline-block;
+				width:22px; height:17px;
+				position:absolute;right:-7px;top:-1px;
+				background-image: url('./../ui/icons/check.png');
+			}
+		#view [data-icon]{
+			cursor:pointer;
+			position:absolute; 
+			right:0px; top:13px;
+			width:36px; height:36px;
+		}
+			#view [data-icon="ppt"]{
+				background-image: url('./../ui/icons/icon-ppt.png');
+			}
+			#view [data-icon="hwp"]{
+				background-image: url('./../ui/icons/icon-hwp.png');
+			}
+			#view [data-icon="mp4"]{
+				background-image: url('./../ui/icons/icon-mp4.png');
+			}
+			#view [data-icon="img"]{
+				background-image: url('./../ui/icons/icon-img.png');
+			}
+			#view [data-icon="mp3"]{
+				background-image: url('./../ui/icons/icon-mp3.png');
+			}
+			#view [data-icon="pdf"]{
+				background-image: url('./../ui/icons/icon-pdf.png');
+			}
+			#view [data-icon="zip"]{
+				background-image: url('./../ui/icons/icon-zip.png');
+			}
+			
+#navi{
+	position:absolute;
+	left:0px; top:0px;
+	width:100%; height:0px;
+	z-index:100;
+}
+
+#navi [data-depth="1"]{
+	position:absolute;
+	z-index:100;
+	left:363px; top:101px;
+}
+	#navi [data-depth="1"] .d-1{
+		-khtml-box-sizing:content-box;
+		-moz-box-sizing:content-box;
+		-webkit-box-sizing:content-box;
+		-ms-box-sizing:content-box;
+		box-sizing:content-box;
+		
+		width:544px; height:52px;
+		background-color:#fff;
+		border:4px solid rgb(0,117,201);
+		border-radius:100px;
+		
+	}
+		#navi [data-depth="1"] .d-1>.dd-select{
+			width:100%; height:100%;
+		}
+			#navi [data-depth="1"] .d-1>.dd-select:after{
+				cursor:pointer;
+				content:'';
+				display:inline-block;
+				position:absolute;
+				right:12px; top:12px;
+				width:35px; height:35px;
+				background-size:200% 100%;
+				background-image:url('../ui/btns/down_arrow.png');
+			}
+			#navi [data-depth="1"] .d-1>.dd-select.on:after{
+				background-image:url('../ui/btns/up_arrow.png');
+			}
+			
+		#navi [data-depth="1"] .d-1>.dd-list{
+			position:absolute;
+			left:0px; top:70px;
+			width:554px; max-height:360px;
+			background-color:#fff;
+			border:4px solid rgb(0,117,201);
+			border-radius:30px;
+			
+			display:none;
+		}
+			#navi [data-depth="1"] .d-1>.dd-list [data-val]{
+				border-top:2px solid rgb(0,117,201);
+			}
+				#navi [data-depth="1"] .d-1>.dd-list [data-val]:nth-child(1){
+					border-top:0px;
+				}
+		#navi [data-depth="1"] .d-1>*>[data-val]{
+			cursor:pointer;
+			width:100%; height:50px;
+			
+			font-size:24px; font-weight:bold;
+			color:#000;
+			line-height:54px;
+		}
+			
+			#navi [data-depth="1"] .d-1>*>[data-val]>p{
+				margin-left:25px;
+			}
+		
+#navi [data-depth="2"]{
+	position:absolute;
+	width:1682px; height:100px;
+	left:119px; top:288px;
+	border-radius:15px 15px 0px 0px;
+	overflow: hidden;
+}
+	#navi [data-depth="2"] [data-val]{
+		width:50%; height:98px;
+		background-color:#B3DFF4;
+		float:left;
+		cursor:pointer;
+		
+		line-height:98px;
+		font-size:28px; font-weight:800;
+		text-align:center;
+		color:#0D3B76;
+		border-left:1px solid #fff;
+		border-right:1px solid #fff;
+	}
+	#navi [data-depth="2"] [data-val]:nth-child(1){
+		border-left:0px;
+	}
+	#navi [data-depth="2"] [data-val]:last-child{
+		border-right:0px;
+	}
+		#navi [data-depth="2"] [data-val] [data-icon]{
+			position:relative;
+			top:31px;
+			display:inline-block;
+			width:36px; height:36px;
+			line-height:38px;
+			background-color:#064285;
+			border-radius:100px;
+			color:#FFFFFF;
+			font-size:31px; font-weight:bold;
+		}
+	#navi [data-depth="2"] [data-val].on{
+		cursor:default;
+		background-color:#56B7E7;
+	}
+		#navi [data-depth="2"] [data-val].on [data-icon]{
+			background-color:#064285;
+			color:#fff;
+		}
+
+
+
+#list{}
+
+	#list .title>span:nth-child(1){
+		background-color: #AC6DAD;
+		width:80px; height:24px;
+		line-height:26px; 
+		font-size:14px; font-weight:normal; 
+		color:#fff;
+		display:inline-block;
+		text-align:center;
+		border-radius:100px;
+		position:relative;
+		left:0px; top:16px;
+		margin-right:10px;
+	}
+		

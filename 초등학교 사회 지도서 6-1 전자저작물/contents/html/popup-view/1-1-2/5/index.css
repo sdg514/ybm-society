@@ -1,0 +1,17 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-slide=""]:nth-child(1) [data-note="dot"]>*:nth-child(1){
+    top: 33px;
+}
+
+[data-response-type="singleChoice"][data-mode="checkbox"] [data-choice].correct:after, [data-response-type="multipleChoice"][data-mode="checkbox"] [data-choice].correct:after{
+    left: -3px; top: 0px;
+    width: 30px; height: 30px;
+}
+
+[data-balloon="설명"]:after{
+    background-image: url(./res/img.png);
+    width: 236px;
+}

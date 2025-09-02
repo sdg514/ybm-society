@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body data-lesson="1">
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="단원 마무리">
+        	<p>빈칸에 알맞은 단어를 쓰면서 생각 그물을 완성해 봅시다.</p>
+        </div>
+        
+        <!--[생각 그물]
+           -data-mind-navi, 
+           -data-mind-body [data-skill="tab"] 로 화면 구성 필수
+         -->
+        <div data-skill="mind">
+            <!--생각그물 왼쪽 화면 글-->
+            <div data-mind-navi="2">
+                <p>민주화와 산업화로<br/> 달라진 생활 모습</p>
+            </div>
+            
+            <!--왼쪽 하단 텝 버튼 기능과 화면 -->
+            <div data-mind-body="" data-skill="tab">
+                
+                <!--뎁 화면 아이템-->
+                <div data-tab="1" data-ui="mt:20">
+                	
+                    <!--사각 모양 배경 만들기-->
+                    <div data-title="mind">
+                        <p>민주화를 위한 시민들의 노력</p>
+                    </div>
+                        
+                    <div data-mind-box="" data-ui="Fs:50 LH:70">
+						<!--[퀴즈 버튼]- data-skill="answer|ex|reset|answerReset|exReset"-->
+	                    <div data-skill="answerReset" data-id="q-1" data-ui="r:0 t:-70"></div>
+
+                    	<quizItem data-id="q-1" data-ui="Oy:a py:5">
+                    		<div data-ui="h:600">
+								<div data-note="dot">
+									<span data-ui="t:22">*</span>
+									<p><b data-ui="F:Map">4·19 혁명:</b> 이승만 정부의 독재와 <feedbackItem data-word="6"><span>3·15 부정 선거</span></feedbackItem> → 마산에서 시위 도중 김주열 사망 → 전국으로 퍼진 시민들의 시위 → 이승만 대통령이 물러남.</p>
+								</div>
+								
+								<div data-note="dot" data-ui="mt:20">
+									<span data-ui="t:22">*</span>
+									<p>
+										<b data-ui="F:Map"><feedbackItem data-word="7"><span>5월 민주화 운동</span></feedbackItem>:</b> 전두환의 정권 장악 → 시민들의 민주화 요구 시위 → 비상계엄 선포 → 광주 시위에 계엄군이 폭력적으로 진압 → 시민군을 조직해 맞섰으나 결국 진압됨.
+									</p>
+								</div>
+
+								<div data-note="dot" data-ui="mt:20">
+									<span data-ui="t:22">*</span>
+									<p><b data-ui="F:Map">6월 민주 항생:</b> 박종철이 고문으로 사망 → 전두환 정부의 독재에 반대하는 전국적인 시위 → 대통령 직선제 요구 →<feedbackItem data-word="8"><span>6·29 민주화 선언</span></feedbackItem></p>
+								</div>
+							</div>
+                    	</quizItem>
+                    </div>
+                    
+                </div>
+                
+                <!--뎁 화면 아이템-->
+                <div data-tab="2" data-ui="mt:150">
+                	
+                    <!--사각 모양 배경 만들기-->
+                    <div data-title="mind">
+                        <p>민주화에 따른 생활 모습 변화</p>
+                    </div>
+                        
+                    <div data-mind-box="" data-ui="Fs:50 LH:70">
+                    	<!--[퀴즈 버튼]- data-skill="answer|ex|reset|answerReset|exReset"-->
+	                    <div data-skill="answerReset" data-id="q-2" data-ui="r:0 t:-70"></div>
+	                    
+                        <!--퀴즈 아이템-->
+                        <quizItem data-id="q-2">
+                            <div data-note="dot">
+                            	<span data-ui="t:22">*</span>
+                            	<p><feedbackItem data-word="9"><span>대통령 직선제</span></feedbackItem>, 지방 자치제 시행</p>
+                            </div>
+                            
+                            <div data-note="dot" data-ui="mt:20">
+                            	<span data-ui="t:22">*</span>
+                            	<p>자유 ∙ 평등 ∙ 인권의 존중, 민주적인 태도 강조</p>
+                            </div>
+
+                            <div data-note="dot" data-ui="mt:20">
+                            	<span data-ui="t:22">*</span>
+                            	<p>시민 사회의 발전과 시민 참여 방법의 다양화</p>
+                            </div>
+                        </quizItem>
+                    </div>
+                </div>
+
+				<!--뎁 화면 아이템-->
+                <div data-tab="3" data-ui="mt:100">
+                	
+                    <!--사각 모양 배경 만들기-->
+                    <div data-title="mind">
+                        <p>산업화 과정</p>
+                    </div>
+                        
+                    <div data-mind-box="" data-ui="Fs:50 LH:70">
+                        <!--[퀴즈 버튼]- data-skill="answer|ex|reset|answerReset|exReset"-->
+	                    <div data-skill="answerReset" data-id="q-3" data-ui="r:0 t:-70"></div>
+
+                    	<!--퀴즈 아이템-->
+                        <quizItem data-id="q-3">
+                            <div data-note="dot">
+                            	<span data-ui="t:22">*</span>
+                            	<p>
+                            		<b data-ui="F:Map">1960년대:</b> 가발, 의류, 신발 등을 만드는 <feedbackItem data-word="10"><span>경공업</span></feedbackItem> 발달
+                            	</p>
+                            </div>
+
+                            <div data-note="dot" data-ui="mt:20">
+                            	<span data-ui="t:22">*</span>
+                            	<p>
+                            		<b data-ui="F:Map">1970~1980년대:</b> 철강, 선박 등이나 플라스틱, 화학 섬유 제품 등을 만드는 중화학 공업 발달
+                            	</p>
+                            </div>
+                            
+                            <div data-note="dot" data-ui="mt:20">
+                            	<span data-ui="t:22">*</span>
+                            	<p>
+                            		<b data-ui="F:Map">1990년대 이후:</b> 반도체, 정보 통신 산업, 첨단 산업, 서비스 산업 발달
+                            	</p>
+                            </div>
+                        </quizItem>
+                    </div>
+                </div>
+
+				<!--뎁 화면 아이템-->
+                <div data-tab="4" data-ui="mt:100">
+                	
+                    <!--사각 모양 배경 만들기-->
+                    <div data-title="mind">
+                        <p>산업화에 따른 생활 변화</p>
+                    </div>
+                        
+                    <div data-mind-box="" data-ui="Fs:50 LH:70">
+                        <!--[퀴즈 버튼]- data-skill="answer|ex|reset|answerReset|exReset"-->
+	                    <!-- <div data-skill="answerReset" data-id="q-4" data-ui="r:0 t:-70"></div> -->
+
+                    	<!--퀴즈 아이템-->
+                        <quizItem data-id="q-4">
+                            <div data-note="dot">
+                            	<span data-ui="t:22">*</span>
+                            	<p>
+                            		<b data-ui="F:Map">성과:</b> 교통 발달, 교육 수준 향상, 여가 생활의 확대, 의료 기술의
+									발달로 평균 수명 연장
+                            	</p>
+                            </div>
+
+                            <div data-note="dot" data-ui="mt:20">
+                            	<span data-ui="t:22">*</span>
+                            	<p>
+                            		<b data-ui="F:Map">한계:</b> 도시와 농촌 문제, 노동 문제, 빈부 격차, 환경 문제 발생
+                            	</p>
+                            </div>
+                        </quizItem>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

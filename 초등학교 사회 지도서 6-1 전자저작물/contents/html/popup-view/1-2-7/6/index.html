@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+    	
+        <!--주제-->
+        <div data-subject="함께 하는 창의 활동">
+        	<span>우리나라의 산업화 기념우표 만들기</span>
+        </div>
+        
+        <div data-skill="slide" data-ui="h:800">
+        	
+        	<div data-slide="">
+        		<div data-title="질문">
+					<p>우리나라의 각 시기별로 있었던 일을 정리해 산업화 기념우표를 만들어 봅시다.</p>
+				</div>
+		        <div data-title="창의 활동">
+		        	<p><span data-icon="별">★</span> <span>배운 내용 떠올리기</span></p>
+		        	<div>
+						<p data-note="r-1">우리나라에서 발행한 산업화 관련 기념우표를 살펴보고 우리나라의 산업화 과정을 떠올려 봅시다.</p>
+					</div>
+		        </div>
+		        
+		        <div data-ui="BG:res/img-1.png w:794 h:415 P:r mx:auto mt:10"></div>
+        	</div>
+        	
+        	<div data-slide="">
+        		
+        		<div data-title="창의 활동">
+		        	<p><span data-icon="별">★</span> <span>배운 내용 떠올리기</span></p>
+		        	<div>
+						<p data-note="r-2" data-ui="P:r y:7">모둠 친구들과 각 시기별 경제적 상황과 발달한 주요 산업을 써 봅시다.</p>
+					</div>
+		        	<!--퀴즈 버튼-->
+		        	<div data-skill="exReset" data-id="q-1" data-ui="r:0 b:-80"></div>
+		        </div>
+		        
+		        <!--퀴즈-->
+		        <quizItem data-id="q-1" data-ui="BG:res/img-2.png w:883 h:600 P:r mx:auto mt:20">
+					<div data-ui="F:map Fs:25 LH:30 Fc:#fff">
+						<p data-ui="P:a x:159 y:10">1950년대</p>
+						<p data-ui="P:a x:602 y:10">1960년대</p>
+						<p data-ui="P:a x:131 y:323">1970~1980년대</p>
+						<p data-ui="P:a x:595 y:323">1990년대 이후</p>
+					</div>
+					<div data-ui="Fs:25 LH:35">
+						<p data-ui="P:a x:44 y:65">6∙25 전쟁으로 산업 시설이 파괴됨.</p>
+						<p data-ui="P:a x:44 y:103">밀가루, 설탕 등 생활필수품을 만드<br/> 는 소비재 산업이 발달함.</p>
+					</div>
+		            <!--[정답 일때 화면 표시]-->
+		            
+		        	<assessmentItem data-response-type="essay" 
+	                            data-mode="include" 
+	                            data-style-box="white"
+	                            data-ui="Fs:40 LH:60">
+	                
+	                <itemBody>
+	                	<textarea data-ui="w:330 h:200 P:a x:500 y:55"></textarea>
+	                    <textarea data-ui="w:330 h:200 P:a x:60 y:365"></textarea>
+	                    <textarea data-ui="w:330 h:200 P:a x:515 y:365"></textarea>
+	                </itemBody>
+	                
+	                <correctResponse data-ui="Fc:#641800 Fs:28 LH:40">
+	                	<p data-ui="w:330 P:a x:490 y:60">정부가 경제 개발 5개년 계획을 시행함.</p>
+	                    <p data-ui="w:330 P:a x:490 y:135 LS:-1">의류, 가발, 신발 등과 같은 제품을 만드는 경공업이 발달함.</p>
+	                    
+	                    <p data-ui="w:330 P:a x:60 y:372 LS:-1">수출액과 국민 소득이 늘어나 사람들의 생활 수준이 향상됨.</p>
+	                    <p data-ui="w:330 P:a x:60 y:447">중화학 공업, 전자 산업이 발달함.</p>
+
+	                    <p data-ui="w:330 P:a x:510 y:374">컴퓨터와 전자 제품의 생산이 늘어나 핵심 부품인 반도체의 중요성이 커짐.</p>
+						<p data-ui="w:330 P:a x:510 y:495">반도체 산업, 정보 통신 산업이 성장함.</p>
+	                    
+	                </correctResponse>
+	            </assessmentItem>
+		            
+		        </quizItem>
+        	</div>
+        </div>
+    </div>
+</body>
+</html>
+

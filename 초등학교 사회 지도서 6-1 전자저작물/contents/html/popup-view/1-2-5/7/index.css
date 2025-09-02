@@ -1,0 +1,11 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-note="dot"]>*:nth-child(1){
+    top: 28px;
+}
+
+[data-slide=""]:nth-child(7) [data-note="r-1"]:before{
+    top: -4px;
+}

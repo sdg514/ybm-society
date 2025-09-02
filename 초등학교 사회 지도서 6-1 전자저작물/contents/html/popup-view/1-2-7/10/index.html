@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        
+        <!--주제-->
+        <div data-subject="기억에 남는 내용 이야기하기"></div>
+        
+        <div data-box="" data-ui="mt:70 Fs:70 LH:100">
+        	<p>이번 단원에서 배운 내용 중 가장 기억에 남는 내용을 이야기해 봅시다.</p>
+        	<!--퀴즈 버튼-->
+        	<div data-skill="exReset" data-id="q-1" data-ui="r:0 t:-80"></div>
+        </div>
+        
+        <!--퀴즈-->
+        <quizItem data-id="q-1" data-ui="mt:15">
+            <!--[정답 일때 화면 표시]-->
+            
+        	<feedbackItem>
+        		<div data-box="정답" data-ui="Fs:65 Fw:b LH:90">
+                	<div data-note="dot">
+                		<span data-ui="t:32">*</span>
+                		<p>민주화 과정에서 시민들의 여러 노력이 기억에 남습니다.</p>
+                	</div>
+                	<div data-note="dot">
+                		<span data-ui="t:32">*</span>
+                		<p>산업화로 교통이 발달하고 생활 수준도 높아졌지만 환경 오염 등 여러 가지 문제가 발생했다는 점입니다.</p>
+                	</div>
+                </div>
+        	</feedbackItem>
+            
+        </quizItem>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="배운 내용 정리하기"></div>
+        
+        <div data-title="2.">
+            <p>다음 사진을 보고 평화 통일을 이루기 위해 우리는 어떤 노력을 해야 하는지 써 봅시다.</p>
+            <div data-skill="exReset" data-id="q-1" data-ui="r:0 t:90"></div>
+        </div>
+        
+        <div data-ui="P:r mt:30 ml:130">
+        	
+        	<div data-ui="Fs:40 LH:50 Ta:c">
+                <div data-ui="D:ib w:585">
+                    <img src="res/img-1.png"  data-ui="w:585 Br:20"/>
+                    <p data-ui="mt:10"><img src="./res/위.png" alt="" data-ui="w:50"/> 평화 통일 캠페인</p>
+                </div>
+                <div data-ui="D:ib w:590">
+                    <img src="res/img-2.png"  data-ui="w:590 Br:20"/>
+                    <p data-ui="mt:10"><img src="./res/위.png" alt="" data-ui="w:50"/> 평화 통일 기원 마라톤</p>
+                </div>
+        	</div>
+        	
+        	<div data-ui="mt:100">
+        		<img src="res/icon-pen.png" data-ui="w:68 P:a x:5 y:402"/>
+        		<img src="res/bg-note.png"  data-ui="w:1550"/>
+        		
+    			<quizItem data-id="q-1" data-ui="P:a x:28 y:380">
+			        <!--
+		              - [입력 기능]
+		              - data-mode="default(매칭)|cross(교차)|include(포함)"
+		              - 정답이 여러개일 경우 answer 안에 "정답1,정답2"와 같이 , 를 사용한다.
+		              - 단답형 일 경우 data-style="word" 추가 및 width 값 필수
+		            -->	
+	        		<assessmentItem data-response-type="essay" 
+		                            data-etc="essay"
+		                            data-ui="D:ib w:1542 h:240 Fs:65 LH:135">
+		                <itemBody>
+		                	<textarea data-ui="px:45"></textarea>
+		                </itemBody>
+		                
+		                <correctResponse data-ui="px:45">
+		                    <answer>
+                                <span data-ui="Fc:#641800 P:r x:15">한반도의 평화와 통일을 위한 활동에 적극적으로 참여합니다.</span></answer>
+		                </correctResponse>
+		            </assessmentItem>
+            		
+        		</quizItem>
+        			
+        		
+        	</div>
+        </div>
+        
+    </div>
+</body>
+</html>
+

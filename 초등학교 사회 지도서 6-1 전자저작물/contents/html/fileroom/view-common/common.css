@@ -1,0 +1,114 @@
+#content{
+	width:1920px; height:1080px;
+}
+
+#ch{
+	position:absolute;
+    width:154px; height:115px;
+	left: 1511px;
+    top: 525px;
+    background-image: url('./../ui/icons/ch.png');
+}
+
+
+[data-btn="game-didim"]{
+	width:330px; height:82px;
+	background-image: url('./../ui/btns/btn-game-didim.png');
+	position:absolute;
+	left: 1324px;
+    top: 632px;
+}
+
+#download{
+	position:absolute;
+	left:112px; top:200px;
+}
+	#download [data-btn]{
+		width:216px; height:58px;
+		position: absolute;
+	}
+		#download [data-btn="all"]{
+			background-image: url('./../ui/btns/btn-download-all.png');
+		}
+		#download [data-btn="select"]{
+			left:226px;
+			background-image: url('./../ui/btns/btn-download-select.png');
+		}
+		
+#view{
+	position:absolute;
+	left:132px; top:298px;
+}
+#list{
+	position:absolute;
+	left:20px; top:20px;
+	width:1648px; height:684px;
+	overflow-x:hidden; overflow-y:auto;
+}
+	#list>ul{
+		display:inline-block;
+		float:left;
+		width:542px;
+	}
+
+	#list>ul>li{
+		cursor:pointer;
+		position:relative;
+		width:542px;
+		height:37px;
+		line-height:37px;
+		display:inline-block;
+		margin-top:20px;
+		
+		font-size:22px;
+		font-weight:bold;
+	} 
+		#list>ul>li:nth-child(1){
+			margin-top:0px;
+		}
+	#list>ul>li [data-btn="checkbox"]{
+		
+		position:relative; 
+		top:8px; 
+		margin-left:5px;
+		margin-right:15px;
+		width:22px; height:22px;
+		border:2px solid rgb(179, 179, 179);
+		border-radius: 5px;
+		background-color: rgb(255, 255, 255); 
+	}
+		#list>ul>li [data-btn="checkbox"].switch:after{
+			content:'';
+			display:inline-block;
+			width:22px; height:17px;
+			position:absolute;right:-7px;top:-1px;
+			background-image: url('./../ui/icons/check.png');
+		}
+	#list>ul>li [data-icon]{
+		cursor:pointer;
+		position:relative; 
+		display:inline-block;
+		width:36px; height:36px;
+		margin-right:7px;
+	}
+		#list [data-icon="ppt"]{
+			background-image: url('./../ui/icons/icon-ppt.png');
+		}
+		#list [data-icon="hwp"]{
+			background-image: url('./../ui/icons/icon-hwp.png');
+		}
+		#list [data-icon="mp4"]{
+			background-image: url('./../ui/icons/icon-mp4.png');
+		}
+		#list [data-icon="img"]{
+			background-image: url('./../ui/icons/icon-img.png');
+		}
+		#list [data-icon="mp3"]{
+			background-image: url('./../ui/icons/icon-mp3.png');
+		}
+		#list [data-icon="pdf"]{
+			background-image: url('./../ui/icons/icon-pdf.png');
+		}
+		#list [data-icon="zip"]{
+			background-image: url('./../ui/icons/icon-zip.png');
+		}

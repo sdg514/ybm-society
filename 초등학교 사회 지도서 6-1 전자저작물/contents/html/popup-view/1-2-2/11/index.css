@@ -1,0 +1,7 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-slide=""]:nth-child(1) [data-note="dot"]>*:nth-child(1){
+    top: 33px;
+}

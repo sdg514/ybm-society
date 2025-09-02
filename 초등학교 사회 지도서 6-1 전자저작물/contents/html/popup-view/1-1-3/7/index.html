@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="뜻">
+        	<span>개성 공단 운영</span>
+        </div>
+        <!--퀴즈-->
+        <quizItem data-id="q-1" data-box="" data-ui="p:70 Fs:70 LH:100 mt:50">
+            <p data-ui="w:900 D:ib">
+                <span>남북한은 경제적 교류를 하려고 개성 공단을 설치해 남한의</span>
+                <!--[?기능]-->
+                <assessmentItem data-response-type="?" 
+                                data-mode="" 
+                                class="">
+                    <correctResponse>자본과 기술</correctResponse>
+                </assessmentItem><span>, 북한의</span>
+                <!--[?기능]-->
+                <assessmentItem data-response-type="?" 
+                                data-mode="" 
+                                class="">
+                    <correctResponse>토지와 노동</correctResponse>
+                </assessmentItem><span>을 결합한 형태로 운영하였다.</span>
+            </p>
+            <div data-ui="w:593 D:ib Ta:c">
+                <img src="./res/img-1.jpg" alt="판문점" data-ui="w:100%"/>
+                <p data-ui="mt:20 LH:75 Fs:61 Fw:b">▲ 개성 공단에서 일하는 북한 노동자들</p>
+            </div>
+            <!--[퀴즈 버튼]
+            - data-skill="answer|ex|reset|answerReset|exReset"
+            -->
+            <div data-skill="answerReset" data-id="q-1" data-ui="r:0 b:-80"></div>
+        </quizItem>
+    </div>
+</body>
+</html>
+

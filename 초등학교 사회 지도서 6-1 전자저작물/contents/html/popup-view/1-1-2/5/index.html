@@ -1,0 +1,250 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+    	
+        <!--주제-->
+        <div data-subject="조사 활동">
+        	<p>전쟁과 분단으로 나타난 문제 조사하기</p>
+        </div>
+        
+        <div data-title="질문" data-ui="ml:55">
+        	<p>6·25 전쟁과 관련 있는 장소에 가서 전시물을 살펴보고 전쟁과 분단으로 나타난 문제를 조사해 봅시다.</p>
+        </div>
+        
+        <div data-skill="slide" data-ui="h:640 mt:10">
+        	<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#1faee6"><span data-ui="Fc:#fff BGc:#1faee6 Br:10 p:10">1단계</span> <span data-ui="F:'Jalnan' LH:75">조사할 장소 정하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>모둠별로 6·25 전쟁으로 나타난 문제를 조사할 장소나 누리집을 정합니다.</p>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-1" data-ui="r:0 y:80"></div>
+        		</div>
+				<!--퀴즈-->
+				<quizItem data-id="q-1" data-ui="mt:30">
+					<!--[정답 일때 화면 표시]-->
+					<feedbackItem data-box="">
+						<div data-note="dot" data-ui="Fs:50 LH:90">
+							<span>*</span>
+							<p>호남 호국 기념관 <!--<a data-ui="Fc:#06f" href="https://www.honam625.or.kr/" target="_blank">--</a>--></p>
+						</div>
+						<div data-note="dot" data-ui="Fs:50 LH:90">
+							<span>*</span>
+							<p>국립 6·25 전쟁 납북자 기념관<br/><!--<a data-ui="Fc:#06f" href="https://www.abductions625.go.kr/index.do" target="_blank"></a>--></p>
+						</div>
+						<div data-note="dot" data-ui="Fs:50 LH:90">
+							<span>*</span>
+							<p>전쟁 기념관 <!--<a data-ui="Fc:#06f" href="https://www.warmemo.or.kr:8443/" target="_blank"></a>--></p>
+						</div>
+						<div data-note="dot" data-ui="Fs:50 LH:90">
+							<span>*</span>
+							<p>대한민국 역사 박물관 <!--<a data-ui="Fc:#06f" href="https://www.much.go.kr/" target="_blank"></a>--></p>
+						</div>
+
+						<div data-style="설명" data-ui="P:a r:0 y:0">
+        				
+							<div data-balloon="설명" data-ui="mb:335">
+								<p>비무장 지대, 땅굴 등이나<br/> 우리 지역에 전쟁과<br/> 관련 있는 장소를<br/> 조사해도 좋아요.</p>
+								<tail data-ui="x:60%"></tail>
+							</div>
+						</div>
+					</feedbackItem>
+				</quizItem>
+        	</div>
+        	<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#d2686d"><span data-ui="Fc:#fff BGc:#d2686d Br:10 p:10">2단계</span> <span data-ui="F:'Jalnan' LH:75">조사할 내용 정하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>모둠원별로 전쟁과 분단으로 나타난 문제 가운데 무엇을 조사할지 정합니다.</p>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-2" data-ui="r:0 y:147"></div>
+        		</div>
+        		<div data-ui="mt:30 center">
+        			<img src="./res/img-1.png" alt="이미지" data-ui="w:1500"/>
+					
+					<quizItem data-id="q-2" data-ui="P:a x:1160 y:440">
+						<!--
+						  - [입력 기능]
+						  - data-mode="default(매칭)|cross(교차)|include(포함)"
+						  - 정답이 여러개일 경우 answer 안에 "정답1,정답2"와 같이 , 를 사용한다.
+						  - 단답형 일 경우 data-style="word" 추가 및 width 값 필수
+						-->	
+						<assessmentItem data-response-type="essay" 
+										data-etc="essay"
+										data-ui="D:ib w:290 h:135 Fs:65 LH:70">
+							<itemBody>
+								<textarea></textarea>
+							</itemBody>
+							
+							<!-- correctResponse -->
+							<feedbackItem>
+								<answer data-ui="mt:30 LS:-4">경제적 문제</answer>
+							</feedbackItem>
+						</assessmentItem>
+						
+					</quizItem>
+
+					
+        		</div>
+        	</div>
+
+			<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#859ace"><span data-ui="Fc:#fff BGc:#859ace Br:10 p:10">3단계</span> <span data-ui="F:'Jalnan' LH:75">조사하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>모둠에서 정한 장소에 가서 전시물을 살펴보고 전쟁과 분단으로 나타난 문제를 조사합니다.</p>
+        		</div>
+        		<div data-ui="mt:30 center">
+					<p data-box="설명" data-ui="P:a x:100 y:210 w:500">현장 답사하기</p>
+					<p data-box="설명" data-ui="P:a x:800 y:210 w:500">누리집 방문하기</p>
+        			<img src="./res/img-2.png" alt="이미지" data-ui="w:640"/>
+					<img src="./res/img-2-1.png" alt="이미지" data-ui="w:640 ml:50"/>
+					
+        		</div>
+        	</div>
+
+			<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#5cb753"><span data-ui="Fc:#fff BGc:#5cb753 Br:10 p:10">4단계</span> <span data-ui="F:'Jalnan' LH:75">조사한 내용 정리하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>조사한 전시물의 사진을 붙이고 전쟁과 분단으로 나타난 문제를 정리합니다.</p>
+					
+        		</div>
+        		<div data-ui="mt:10 center">
+        			<img src="./res/img-3.png" alt="이미지" data-ui="w:1100"/>
+        		</div>
+        	</div>
+
+			<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#5cb753"><span data-ui="Fc:#fff BGc:#5cb753 Br:10 p:10">4단계</span> <span data-ui="F:'Jalnan' LH:75">조사한 내용 정리하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>조사한 전시물의 사진을 붙이고 전쟁과 분단으로 나타난 문제를 정리합니다.</p>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-4" data-ui="r:-30 y:70"></div>
+        		</div>
+				<!--퀴즈-->
+        		<quizItem data-id="q-4" data-box="" data-ui="mt:30">
+					<p data-ui="Fs:65"><인권 침해></p>
+					<feedbackItem data-ui="Oy:a h:300">
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>전쟁으로 군인을 비롯한 많은 사람이 목숨을 잃었습니다.</p>
+						</div>
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>어린 학생들도 나라를 지키려고 전쟁터에 나가서 희생되었습니다.</p>
+						</div>
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>가족과 부모를 잃은 아이들이 생겨났습니다.</p>
+						</div>
+					</feedbackItem>
+        		</quizItem>
+        	</div>
+
+			<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#5cb753"><span data-ui="Fc:#fff BGc:#5cb753 Br:10 p:10">4단계</span> <span data-ui="F:'Jalnan' LH:75">조사한 내용 정리하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>조사한 전시물의 사진을 붙이고 전쟁과 분단으로 나타난 문제를 정리합니다.</p>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-5" data-ui="r:-30 y:70"></div>
+        		</div>
+        		<quizItem data-id="q-5" data-box="" data-ui="mt:30">
+					<p data-ui="Fs:65"><환경 파괴></p>
+					<feedbackItem>
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>전쟁으로 학교, 공장, 다리 등이 부서졌습니다.</p>
+						</div>
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>산림이 파괴되고, 수많은 동식물이 사라졌습니다.</p>
+						</div>
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>대기 오염, 물 오염 등 환경 오염이 발생하였습니다.</p>
+						</div>
+					</feedbackItem>
+        		</quizItem>
+        	</div>
+
+			<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#5cb753"><span data-ui="Fc:#fff BGc:#5cb753 Br:10 p:10">4단계</span> <span data-ui="F:'Jalnan' LH:75">조사한 내용 정리하기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>조사한 전시물의 사진을 붙이고 전쟁과 분단으로 나타난 문제를 정리합니다.</p>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-6" data-ui="r:-30 y:70"></div>
+        		</div>
+        		<quizItem data-id="q-6" data-box="" data-ui="mt:30">
+					<p data-ui="Fs:65"><사회 문제></p>
+					<feedbackItem data-ui="Oy:a h:300">
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>전쟁으로 희생된 사람들의 유해를 다 찾지 못했고, 실종된 사람들이 있습니다.</p>
+						</div>
+						<div data-note="dot" data-ui="Fs:65 LH:100 Fw:b">
+							<span>*</span>
+							<p>분단으로 이산가족이 발생하여 서로 만나지 못하고 있습니다.</p>
+						</div>
+					</feedbackItem>
+        		</quizItem>
+        	</div>
+
+			<div data-slide="">
+				<div data-ui="Fs:45 LH:70">
+					<p data-ui="Fc:#ec7f25"><span data-ui="Fc:#fff BGc:#ec7f25 Br:10 p:10">5단계</span> <span data-ui="F:'Jalnan' LH:75">조사한 소감 나누기</span></p>
+				</div>
+        		<div data-ui="Fs:45 LH:70">
+        			<p>조사하면서 느낀 점을 모둠 친구들과 이야기합니다.</p>
+        		</div>
+        		<div data-ui="mt:100 center">
+					<img src="./res/img-4.png" alt="이미지" data-ui="w:1400"/>
+					<div data-ui="Ta:j Fs:33 LH:52">
+						<p data-ui="P:a x:275 y:300 w:395 Ti:40">전쟁이 일어나 수많은 사람이 다치거나 목숨을 잃고, 가족과 헤어져 만날 수 없게 되었다는 점이 안타까웠어.</p>
+						<p data-ui="P:a x:866 y:302 w:418 Ti:40 LS:-0.5">지금까지도 전쟁과 분단으로 아픔을 겪는 사람들이 있다는 것을 알게 되었어. 그들을 위해 우리가 할 수 있는 일을 찾아보자.</p>
+					</div>
+        		</div>
+        	</div>
+        </div>
+    </div>
+    
+</body>
+</html>
+

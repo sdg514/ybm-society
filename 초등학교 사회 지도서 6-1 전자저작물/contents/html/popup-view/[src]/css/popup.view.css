@@ -1,0 +1,1555 @@
+/* 10.30 서동군 수정 (핵심 용어,단원 소개) */
+#popup-view .popupVideo{
+	z-index:999;
+}
+
+#popup-view{
+	position:absolute;
+	left:0px; top:0px;
+	width:1742px; height:981px;
+	/* border: 1px solid black; */
+}
+
+b{font-weight:900;}
+[dats-style]{color:#1c1c1c;}
+feedbackItem{color:#641800;font-size:inherit;line-height:inherit;}
+
+[data-drag="p"].correct{
+	color:#db0101;
+}
+
+input,textarea{
+	font-family:inherit;
+	font-size:inherit;
+	font-weight:inherit;
+	line-height:inherit;
+}
+
+/* ============
+  UI
+ ==============*/
+[data-response-type="?"]>itemBody{
+	background-color: #ffcc82;
+    border: 6px solid #ffcc82;
+}
+[data-response-type="?"]>itemBody:after{
+	border-image: url("./../../[res]/icons/물음표.png")
+}
+
+/* ============
+  UI
+ ==============*/
+.scroll.center{
+	display:inline-block !important;
+}
+	.scroll>div{
+		position:relative;
+		width:100%; height:100%;
+		overflow-x:hidden;
+		overflow-y:auto;
+		padding-right:30px;
+	}
+[data-style].scroll{
+	padding-right:20px;
+}
+	[data-style].scroll>div{
+		padding-right:30px;
+	}
+
+/**===============
+ * 	이미지
+ =================*/
+img[data-style="border"]{
+	border:10px solid #e1e4f4;
+	border-radius:30px;
+}
+img[data-style="round"]{
+	border-radius:30px;
+	overflow:hidden;
+}
+img[data-style="pattern"]{
+	width:1704px;
+	border:16px solid #daddf6;
+	border-radius:40px;
+	border-image: url("./../../[res]/patterns/border-img.png") /* source */ 25 / /* slice */ 40px / /* width */ 0px /* outset */ repeat; /* repeat */
+}
+
+/**===============
+ * 	박스
+ =================*/
+[data-style="word"]{
+	background-color:#fff;
+	border:8px solid #f4db9a;
+	border-radius:20px;
+	margin-top:-8px;
+	padding:0px 0px;
+	top:0px;
+	text-align:center;
+}
+
+/**===============
+ * 	인트로
+ =================*/
+[data-style="intro"]{
+	position:relative;
+	display:table;
+	margin-left:auto;
+	margin-right:auto;
+	width:1347px; height:933px;
+}
+	[data-style="intro"] [data-title]{
+		display:table;
+		text-align:center;
+		
+		font-family:'Andong';
+		font-weight:normal;
+		margin-left:auto;
+		margin-right:auto;
+		margin-top:110px;
+		letter-spacing:-4px;
+		left:-40px;
+	}
+	[data-style="intro"] [data-title]*{
+		margin-left:auto;
+		margin-right:auto;
+		
+	}
+	[data-style="intro"] img{
+		position:absolute;
+		width:100%; left:0px; top:30px;
+	}
+
+/**===============
+ * 	아이콘
+ =================*/
+[data-icon]{
+	position:relative;
+	display:inline-block;
+}
+[data-icon="보기"]{
+	width:130px; height:63px;
+	background-image:url('./../../[res]/icons/보기.png');
+	font-size:0px;
+	top:6px;
+}
+[data-icon="생각 쑥쑥"]{
+	width:252px; height:86px;
+	background-image:url('./../../[res]/icons/생각 쑥쑥.png');
+	font-size:0px;
+	margin:-3px 0;
+}
+[data-icon="별"]{
+	width:32px; height:32px;
+	background-image:url('./../../[res]/icons/별.png');
+	font-size:0px;
+	top:25px;
+}
+/**===============
+ * 	주제
+ =================*/
+[data-subject]{
+	position:relative;
+	display:inline-block;
+	z-index:30;
+	margin-left:14px;
+	margin-top:14px;
+	margin-bottom:14px;
+}
+
+	[data-subject="뜻"],
+	[data-subject="그림"],
+	[data-subject="사진"]{
+		width:auto; height:104px;
+		line-height:104px;
+		
+		font-family:'Jalnan';
+		font-size:50px;
+		font-weight:normal;
+		color:#fff;
+		
+		border-radius:100px;
+		padding:5px 48px 0px 94px;
+	}
+	[data-subject="뜻"]:before,
+	[data-subject="그림"]:before,
+	[data-subject="사진"]:before{
+		content:'';
+		display:inline-block;
+		position:absolute; 
+	}
+	
+		[data-subject="뜻"]{background-color:#f3732c;}
+		[data-subject="뜻"]:before{
+			left:40px; top:33px;
+			width:38px; height:40px;
+			background-image:url('./../../[res]/icons/뜻.png');
+		}
+		[data-subject="그림"]{background-color:#36924a;}
+		[data-subject="그림"]:before{
+			left:40px; top:35px;
+			width:35px; height:32px;
+			background-image:url('./../../[res]/icons/그림.png');
+		}
+		[data-subject="사진"]{background-color:#36924a;}
+		[data-subject="사진"]:before{
+			left:40px; top:35px;
+			width:35px; height:32px;
+			background-image:url('./../../[res]/icons/사진.png');
+		}
+		
+	
+	[data-subject="text"]{
+		width:auto; height:110px;
+		background-color:#f3732c;
+		font-size:75px;
+		font-weight:900;
+		line-height:110px;
+		color:#fff;
+		padding:0px 30px 0px 30px;
+		border-radius:100px;
+	}
+		[data-subject="text"]>*{
+			display:table;
+			padding:0px 10px 0px 15px;
+		}
+		[data-subject="text"]:before{
+			content:'';
+			float:left;
+			position:relative; top:30px;
+			width:42px; height:46px;
+			background-image:url('./../../[res]/icons/subject-text.png');
+		}
+	[data-subject="기억에 남는 내용 이야기하기"]{
+		width:659px; height:121px;
+		background-image:url('./../../[res]/titles/기억에 남는 내용 이야기하기.png');
+	}
+	[data-subject="다음 차시 예고하기"]{
+		width:513px; height:113px;
+		background-image:url('./../../[res]/titles/다음 차시 예고하기.png');
+	}
+	[data-subject="단원 들어가기"]{
+		width:404px; height:122px;
+		background-image:url('./../../[res]/titles/단원 들어가기.png');
+	}
+	[data-subject="배운 내용 돌아보기"]{
+		width:458px; height:120px;
+		background-image:url('./../../[res]/titles/배운 내용 돌아보기.png');
+	}
+	[data-subject="배울 내용 알아보기"]{
+		width:481px; height:113px;
+		background-image:url('./../../[res]/titles/배울 내용 알아보기.png');
+	}
+	[data-subject="배운 내용 정리하기"]{
+		width:465px; height:113px;
+		background-image:url('./../../[res]/titles/배운 내용 정리하기.png');
+	}
+	[data-subject="생각 쑥쑥"]{
+		width:331px; height:121px;
+		background-image:url('./../../[res]/titles/생각 쑥쑥.png');
+	}
+	[data-subject="생각 쑥쑥 돌아보기"]{
+		width:476px; height:122px;
+		background-image:url('./../../[res]/titles/생각 쑥쑥 돌아보기.png');
+	}
+	[data-subject="생각 열기"]{
+		width:345px; height:121px;
+		background-image:url('./../../[res]/titles/생각 열기.png');
+	}
+	[data-subject="스스로 확인하기"]{
+		width:437px; height:113px;
+		background-image:url('./../../[res]/titles/스스로 확인하기.png');
+	}
+	[data-subject="이 주제를 배우면"]{
+		width:460px; height:109px;
+		background-image:url('./../../[res]/titles/이 주제를 배우면.png');
+	}
+	[data-subject="주제 열기"]{
+		width:331px; height:121px;
+		background-image:url('./../../[res]/titles/주제 열기.png');
+	}
+	[data-subject="학습 목표"]{
+		width:352px; height:135px;
+		background-image:url('./../../[res]/titles/학습 목표.png');
+	}
+	[data-subject="해 보기"]{
+		width:301px; height:121px;
+		background-image:url('./../../[res]/titles/해 보기.png');
+	}
+	[data-subject="궁금한 점 이야기하기"]{
+		background-image:url('./../../[res]/titles/궁금한 점 이야기하기.png');
+	}
+	
+	[data-subject="사회 속 직업 이야기"]{
+		width:640px; height:132px;
+		background-image:url('./../../[res]/titles/사회 속 직업 이야기.png');
+	}
+	[data-subject="사회 속 사회 이야기"]{
+		width:640px; height:132px;
+		background-image:url('./../../[res]/titles/사회 속 사회 이야기.png');
+	}
+	[data-subject="핵심 용어"]{
+		width:264px; height:105px;
+		background-image:url('./../../[res]/titles/핵심 용어.png');
+	}
+	
+	
+	[data-subject="사회 놀이터"]{
+		width:1500px; height:128px;
+	}
+		[data-subject="사회 놀이터"]:after{
+			content:'';
+			position:absolute;
+			left:0px; top:0px;
+			display:inline-block;
+			z-index:30;
+			width:149px; height:108px;
+		background-image:url('./../../[res]/titles/사회 놀이터.png');
+		}
+		[data-subject="사회 놀이터"]>div{
+			position:relative;
+			display:inline-block;
+			margin-left:40px;
+		}
+		[data-subject="사회 놀이터"]>div>p{
+			position:relative;
+			z-index:10;
+			display:inline-block;
+			font-size:75px; font-weight:900;
+			height:75px; line-height:75px;
+			color:#000e57;
+			text-indent:75px;
+			padding:0px 40px;
+			top:12px;
+		}
+		[data-subject="사회 놀이터"]>div:before{
+			content:'';
+			display:inline-block;
+			width:100%; height:40px;
+			background-color:#dcf6ff;
+			position:absolute;
+			bottom:-36px;
+			z-index:0;
+			border-radius:100px;
+		}
+	[data-subject="생각 나누기"]{
+		width:1500px; height:128px;
+	}
+		[data-subject="생각 나누기"]:after{
+			content:'';
+			position:absolute;
+			left:0px; top:0px;
+			display:inline-block;
+			z-index:30;
+			width:141px; height:108px;
+			background-image:url('./../../[res]/titles/생각 나누기.png');
+		}
+		[data-subject="생각 나누기"]>div{
+			position:relative;
+			display:inline-block;
+			margin-left:40px;
+		}
+		[data-subject="생각 나누기"]>div>p{
+			position:relative;
+			z-index:10;
+			display:inline-block;
+			font-size:75px; font-weight:900;
+			height:75px; line-height:75px;
+			color:#570000;
+			text-indent:75px;
+			padding:0px 40px;
+			top:12px;
+		}
+		[data-subject="생각 나누기"]>div:before{
+			content:'';
+			display:inline-block;
+			width:100%; height:40px;
+			background-color:#fff8c6;
+			position:absolute;
+			bottom:-36px;
+			z-index:0;
+			border-radius:100px;
+		}
+		
+/**================================*/
+			
+	[data-subject="활동"]{
+		width:100%; height:123px;
+	}
+	[data-subject="활동"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:0px;
+		width:130px; height:123px;
+		background-image:url('./../../[res]/titles/활동.png');
+	}
+		[data-subject="활동"]>p{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:120px;
+			font-size:75px; font-weight:900;
+			margin-left:70px;
+			padding:0px 40px 0px 85px;
+		}
+		[data-subject="활동"] [data-skill="popup"][data-style="moment"]{
+			margin-left:10px;
+		}
+		
+/**================================*/
+	
+	[data-subject="탐구 활동"],
+	[data-subject="놀이 활동"],
+	[data-subject="조사 활동"],
+	[data-subject="토의 활동"],
+	[data-subject="표현 활동"]{
+		width:100%; 
+		margin-left:14px;
+		margin-top:28px;
+		margin-bottom:20px;
+	}
+	[data-subject="탐구 활동"]:after,
+	[data-subject="놀이 활동"]:after,
+	[data-subject="조사 활동"]:after,
+	[data-subject="토의 활동"]:after,
+	[data-subject="표현 활동"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:-14px;
+		width:110px; height:92px;
+		
+	}
+		[data-subject="탐구 활동"]:after{
+			background-image:url('./../../[res]/titles/탐구 활동.png');
+		}
+		[data-subject="놀이 활동"]:after{
+			background-image:url('./../../[res]/titles/놀이 활동.png');
+		}
+		[data-subject="조사 활동"]:after{
+			background-image:url('./../../[res]/titles/조사 활동.png');
+		}
+		[data-subject="토의 활동"]:after{
+			background-image:url('./../../[res]/titles/토의 활동.png');
+		}
+		[data-subject="표현 활동"]:after{
+			background-image:url('./../../[res]/titles/표현 활동.png');
+		}
+		[data-subject="탐구 활동"]>*,
+		[data-subject="놀이 활동"]>*,
+		[data-subject="조사 활동"]>*,
+		[data-subject="토의 활동"]>*,
+		[data-subject="표현 활동"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:70px;
+			padding:19px 30px 9px 60px;
+		}
+		[data-subject="탐구 활동"] [data-skill="popup"][data-style="moment"],
+		[data-subject="놀이 활동"] [data-skill="popup"][data-style="moment"],
+		[data-subject="조사 활동"] [data-skill="popup"][data-style="moment"],
+		[data-subject="토의 활동"] [data-skill="popup"][data-style="moment"],
+		[data-subject="표현 활동"] [data-skill="popup"][data-style="moment"]{
+			margin-left:10px;
+		}
+	
+	
+	
+	
+	
+/**================================*/
+	
+	[data-subject="함께 하는 창의 활동"]{
+		margin-left:14px;
+		margin-top:30px;
+		margin-bottom:25px;
+	}
+	[data-subject="함께 하는 창의 활동"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:-27px;
+		width:266px; height:106px;
+		background-image:url('./../../[res]/titles/함께 하는 창의 활동.png');
+	}
+		[data-subject="함께 하는 창의 활동"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:70px;
+			padding:19px 30px 9px 210px;
+		}
+		
+/**================================*/
+	
+	[data-subject="스스로 평가하기"]{
+		width:100%; 
+		margin-left:14px;
+		margin-top:14px;
+		margin-bottom:42px;
+	}
+		[data-subject="스스로 평가하기"]:after{
+			content:'';
+			display:inline-block;
+			position:absolute;
+			left:0px; top:0px;
+			width:449px; height:117px;
+			background-image:url('./../../[res]/titles/스스로 평가하기.png');
+		}
+		[data-subject="스스로 평가하기"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:70px;
+			padding:19px 30px 9px 320px;
+		}
+/**================================*/
+	
+	[data-subject="단원 마무리"]{
+		width:100%; 
+		margin-left:14px;
+		margin-top:14px;
+		margin-bottom:42px;
+	}
+	[data-subject="단원 마무리"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:0px;
+		width:371px; height:114px;
+		background-image:url('./../../[res]/titles/단원 마무리.png');
+	}
+		[data-subject="단원 마무리"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:70px;
+			padding:19px 30px 9px 320px;
+		}
+
+/**================================*/
+	
+	[data-subject="역량 키우기"]{
+		width:100%; 
+		margin-left:14px;
+		margin-top:35px;
+		margin-bottom:20px;
+	}
+	[data-subject="역량 키우기"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:-24px;
+		width:301px; height:105px;
+		background-image:url('./../../[res]/titles/역량 키우기.png');
+	}
+		[data-subject="역량 키우기"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:70px;
+			padding:19px 30px 9px 250px;
+		}
+	
+	/*=============================*/
+	
+	[data-subject="생활 속 사회 이야기"]{
+		width:100%; 
+		margin-left:14px;
+		margin-top:35px;
+		margin-bottom:20px;
+	}
+	[data-subject="생활 속 사회 이야기"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:-24px;
+		width:294px; height:106px;
+		background-image:url('./../../[res]/titles/생활 속 사회 이야기.png');
+	}
+		[data-subject="생활 속 사회 이야기"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:70px;
+			padding:19px 30px 9px 250px;
+		}
+	[data-subject="더 알아 보기"]{
+		width:100%; 
+		margin-left:14px;
+		margin-top:35px;
+		margin-bottom:20px;
+	}
+	[data-subject="더 알아 보기"]:after{
+		content:'';
+		display:inline-block;
+		position:absolute;
+		left:0px; top:-24px;
+		width:241px; height:106px;
+		background-image:url('./../../[res]/titles/더 알아 보기.png');
+	}
+		[data-subject="더 알아 보기"]>*{
+			display:inline-block;
+			background-color:#fff8c6;
+			border-radius:20px;
+			line-height:44px;
+			
+			font-family:'Jalnan';
+			font-size:50px; 
+			font-weight:normal;
+			margin-left:15px;
+			padding:19px 30px 9px 250px;
+		}
+/**===============
+ * 	제목
+ =================*/
+[data-title]{
+	position:relative;
+	z-index:30;
+	
+	font-size:60px;
+	font-weight:900;
+	line-height:80px;
+	text-align:justify;
+	letter-spacing:-1px;
+}
+	[data-title]>*{
+		display:table;
+		padding-left:10px;
+	}
+	
+	/*====================*/
+	[data-title="mind"]{
+		position:relative;
+		width:100%; height:0px;
+		margin-bottom:70px;
+	}
+	[data-title="mind"]>p{
+		display:table;
+		font-family:'Map';
+		font-size:55px;
+		font-weight:bold;
+		line-height:70px;
+		color:#b14001;
+		background-color:#fff;
+		border:8px solid #fabf24;
+		border-radius:100px;
+		padding:15px 45px;
+		margin-left:auto;
+		margin-right:auto;
+	}
+		[data-lesson="1"] [data-title="mind"]>p{
+			border:8px solid #71c6a5;
+			color:#007a64;
+		}
+		[data-lesson="2"] [data-title="mind"]>p{
+			border:8px solid #fabf24;
+			color:#b14001;
+		}
+		[data-lesson="3"] [data-title="mind"]>p{
+			border:8px solid #739dd3;
+			color:#2e3988;
+		}
+	
+	/*====================*/
+	[data-title="질문"]{
+		font-size:55px;
+		font-weight:900;
+		line-height:80px;
+	}
+		[data-title="질문"]>*{
+			padding-left:14px;
+		}
+		[data-title="질문"]:before{
+			content:'';
+			display:inline-block;
+			width:49px; height:48px;
+			position:relative;
+			top:14px;
+			float:left;
+			background-image:url('./../../[res]/icons/질문.png');
+			background-size:100% 100%;
+		}
+		
+	/*====================*/
+	[data-title="dot"]{
+		font-size:75px;
+		font-weight:bold;
+		line-height:100px;
+	}
+		[data-title="dot"]:before{
+			content:'';
+			display:inline-block;
+			width:29px; height:29px;
+			position:relative;
+			top:34px;
+			float:left;
+			background-image:url('./../../[res]/icons/title-dot.png');
+			background-size:100% 100%;
+		}
+	/*====================*/
+	
+	[data-title="①"],
+	[data-title="②"],
+	[data-title="③"],
+	[data-title="④"],
+	[data-title="⑤"],
+	[data-title="⑥"],
+	[data-title="⑦"],
+	[data-title="⑧"],
+	[data-title="⑨"]{
+		font-family:'Jalnan';
+		font-size:80px;
+		font-weight:normal;
+		line-height:100px;
+		letter-spacing:0px;
+		color:#271515;
+		padding-left:100px;
+	}
+		[data-title="①"]:before,
+		[data-title="②"]:before,
+		[data-title="③"]:before,
+		[data-title="④"]:before,
+		[data-title="⑤"]:before,
+		[data-title="⑥"]:before,
+		[data-title="⑦"]:before,
+		[data-title="⑧"]:before,
+		[data-title="⑨"]:before{
+			content:'';
+			position:absolute; 
+			left:0px; top:6px;
+			width:86px; height:78px;
+		}
+		[data-title="①"]:before{background-image:url('./../../[res]/icons/단원 소개-1.png');}
+		[data-title="②"]:before{background-image:url('./../../[res]/icons/단원 소개-2.png');}
+		[data-title="③"]:before{background-image:url('./../../[res]/icons/단원 소개-3.png');}
+		[data-title="④"]:before{background-image:url('./../../[res]/icons/단원 소개-4.png');}
+		[data-title="⑤"]:before{background-image:url('./../../[res]/icons/단원 소개-5.png');}
+		[data-title="⑥"]:before{background-image:url('./../../[res]/icons/단원 소개-6.png');}
+		[data-title="⑦"]:before{background-image:url('./../../[res]/icons/단원 소개-7.png');}
+		[data-title="⑧"]:before{background-image:url('./../../[res]/icons/단원 소개-8.png');}
+		[data-title="⑨"]:before{background-image:url('./../../[res]/icons/단원 소개-9.png');}
+		
+	
+	/*====================*/
+	
+	[data-title="1."],
+	[data-title="2."],
+	[data-title="3."],
+	[data-title="4."],
+	[data-title="5."],
+	[data-title="6."],
+	[data-title="7."],
+	[data-title="8."],
+	[data-title="9."]{
+		font-size:60px;
+		line-height:80px;
+		letter-spacing:0px;
+		padding-left:60px;
+	}
+		[data-title="1."]:before,
+		[data-title="2."]:before,
+		[data-title="3."]:before,
+		[data-title="4."]:before,
+		[data-title="5."]:before,
+		[data-title="6."]:before,
+		[data-title="7."]:before,
+		[data-title="8."]:before,
+		[data-title="9."]:before{
+			content:'';
+			position:absolute;
+			left:0; top:0;
+			width:30px;
+			text-align:right;
+		}
+		[data-title="1."]:before{content:'1. ';}
+		[data-title="2."]:before{content:'2. ';}
+		[data-title="3."]:before{content:'3. ';}
+		[data-title="4."]:before{content:'4. ';}
+		[data-title="5."]:before{content:'5. ';}
+		[data-title="6."]:before{content:'6. ';}
+		[data-title="7."]:before{content:'7. ';}
+		[data-title="8."]:before{content:'8. ';}
+		[data-title="9."]:before{content:'9. ';}
+	
+	/*====================*/
+			
+	[data-title="활동명"]{
+		display:table;
+		
+		background-color:#6c8ec9;
+		
+		height:86px;
+		border-radius:43px;
+		line-height:86px;
+		padding:0px 30px; 
+		color:#fff;
+		
+		font-size:50px;
+		font-weight:900;
+		
+		margin-left:auto !important;
+		margin-right:auto !important;
+	}
+	
+	/*====================*/
+	
+	[data-title="창의 활동"]>*:nth-child(1){
+		display:inline-block;
+		background-color:#4f74c6;
+		
+		height:86px;
+		border-radius:43px 43px 43px 0;
+		line-height:86px;
+		padding:0px 30px; 
+		color:#fff;
+		
+		font-family:'Map';
+		font-size:50px;
+		font-weight:bold;
+	}
+	[data-title="창의 활동"]>*:nth-child(2){
+		display:block;
+		background-color:#ffdaf3;
+		
+		height:90px;
+		border-radius:0 15px 15px 15px;
+		line-height:90px;
+		color:#1c1c1c;
+		padding:0px 30px;
+		font-size:50px;
+		font-weight:900;
+	}
+	
+	/*====================*/
+	
+#popup-view>[data-title]{
+	margin-left:auto;
+	margin-right:auto;
+	width:calc(100% - 120px);
+}
+/**===============
+ * 	스타일
+ =================*/
+
+/**===============
+ * 	제목
+ =================*/
+[data-slide] [data-box]{
+	width:100%;
+}
+
+[data-box]{
+	position:relative;
+	background-color:#fef6e1;
+	border-radius:30px;
+	padding:25px 50px;
+	
+	width:1650px;
+	
+	font-size:80px; 
+	font-weight:900;
+	line-height:114px;
+	letter-spacing:-1px;
+	
+	text-align:justify;
+	margin-left:auto;
+	margin-right:auto;
+}
+	[data-box="정답"]{
+		background-color:#ffeabd;
+	}
+	[data-box="질문"]{
+		font-family:'Jalnan';
+		background-color:#634b9f;
+		font-size:45px;
+		font-weight:normal;
+		line-height:76px;
+		color:#fff;
+		padding:5px 50px 0px 50px;
+		border-radius:100px;
+	}
+	[data-box="설명"]{
+		display:inline-block;
+		width:100%;
+		background-color:#b2d6ff;
+		font-size:40px;
+		font-weight:900;
+		line-height:50px;
+		text-align:center;
+		color:#1c1c1c;
+		padding:15px 20px;
+		border-radius:20px;
+	}
+	
+	[data-box="?"]{
+		background-color:#fffacc;
+		border:4px solid #f8df6d;
+		border-radius:20px;
+		
+	}
+		[data-box="?"]:after{
+			content:'';
+			display:inline-block;
+			width:50px; height:80px;
+			background-image:url('./../../[res]/icons/드래그-물음표.png');
+			background-size:100% 100%;
+			position:absolute;
+			left:50%; top:50%;
+			transform:translate(-50%, -50%);
+		}
+		
+	[data-box="보기"]{
+		background-color:#f5f3e2;
+		border-radius:25px;
+	}
+		[data-box="보기"]:after{
+			content:'';
+			display:inline-block;
+			width:130px; height:63px;
+			background-image:url('./../../[res]/icons/보기.png');
+			background-size:100% 100%;
+			position:absolute;
+			left:10px; top:-36px;
+		}
+	
+	[data-box="보기-1"]{
+		background-color:#f5f3e2;
+		border-radius:25px;
+	}
+		[data-box="보기-1"]:after{
+			content:'';
+			display:inline-block;
+			width:130px; height:63px;
+			background-image:url('./../../[res]/icons/보기.png');
+			background-size:100% 100%;
+			position:absolute;
+			left:20px; top:50px;
+			transform:translateY(-50%);
+		}
+		
+	[data-drag][data-box="단어"]{
+		position:absolute;
+	}
+	[data-box="단어"]{
+		display:inline-block;
+		background-color:#ff8a00;
+		color:#fff;
+		font-weight:900;
+		text-align:center;
+		border-radius:25px;
+		padding:0;
+	}
+
+[data-bar="r"]{
+	border-right:6px solid #fabf24;
+}
+/**===============
+ * 	제목
+ =================*/
+[data-word]{
+	display:inline-block;
+	position:relative;
+	border:3px solid #909090;
+	border-radius:8px;
+	background-color:#fff;
+	margin-top:-3px;
+	padding:0px 20px;
+	color:#db0101;
+}	
+	[data-word="1"]:after,
+	[data-word="2"]:after,
+	[data-word="3"]:after,
+	[data-word="4"]:after,
+	[data-word="5"]:after,
+	[data-word="6"]:after,
+	[data-word="7"]:after,
+	[data-word="8"]:after,
+	[data-word="9"]:after{
+		display:inline-block;
+		position:absolute;
+		left:5px; top:5px;
+		width:28px; height:28px;
+		font-size:20px; line-height:28px;
+		
+		text-align:center;
+		background-color:#b14001;
+		border-radius:20px;
+		color:#fff;
+	}
+		[data-lesson="1"] [data-word="1"]:after,
+		[data-lesson="1"] [data-word="2"]:after,
+		[data-lesson="1"] [data-word="3"]:after,
+		[data-lesson="1"] [data-word="4"]:after,
+		[data-lesson="1"] [data-word="5"]:after,
+		[data-lesson="1"] [data-word="6"]:after,
+		[data-lesson="1"] [data-word="7"]:after,
+		[data-lesson="1"] [data-word="8"]:after,
+		[data-lesson="1"] [data-word="9"]:after{
+			background-color:#007a64;
+		}
+		
+		[data-lesson="3"] [data-word="1"]:after,
+		[data-lesson="3"] [data-word="2"]:after,
+		[data-lesson="3"] [data-word="3"]:after,
+		[data-lesson="3"] [data-word="4"]:after,
+		[data-lesson="3"] [data-word="5"]:after,
+		[data-lesson="3"] [data-word="6"]:after,
+		[data-lesson="3"] [data-word="7"]:after,
+		[data-lesson="3"] [data-word="8"]:after,
+		[data-lesson="3"] [data-word="9"]:after{
+			background-color:#2e3988;
+		}
+	
+	[data-word="1"]:after{content:'1';}
+	[data-word="2"]:after{content:'2';}
+	[data-word="3"]:after{content:'3';}
+	[data-word="4"]:after{content:'4';}
+	[data-word="5"]:after{content:'5';}
+	[data-word="6"]:after{content:'6';}
+	[data-word="7"]:after{content:'7';}
+	[data-word="8"]:after{content:'8';}
+	[data-word="9"]:after{content:'9';}
+	
+	feedbackItem[data-word]{display:inline-block;}
+	feedbackItem[data-word][data-state="true"]{display:inline-block; color:#db0101;}
+	feedbackItem[data-word]>*{opacity:0;}
+	feedbackItem[data-word][data-state="true"]>*{opacity:1;}
+	feedbackItem[data-word][data-state="true"]:after{display:none;}
+/**===============
+ * 	제목
+ =================*/
+[data-note]{
+	position:relative;
+	font-size:inherit;
+	font-weight:inherit;
+	line-height:inherit;
+	text-align:justify;
+}
+
+	[data-note="dot"]{padding-left:45px;}
+	[data-note="dot"]>*:nth-child(1){
+		display:inline-block;
+		width:24px; height:24px;
+		position:absolute;
+		left:0; top:36px;
+		font-size:0;
+		background-image:url('./../../[res]/icons/note-dot.png');
+		background-size:100% 100%;
+	}
+	
+	[data-note="blank"]{padding-left:45px;}
+	
+	
+	[data-note="-"]{padding-left:45px;}
+	[data-note="-"]>*:nth-child(1){
+		display:inline-block;
+		width:32px; height:13px;
+		position:absolute;
+		left:0; top:27px;
+		font-size:0;
+		background-image:url('./../../[res]/icons/note-minus.png');
+		background-size:100% 100%;
+	}
+	
+	[data-note="예"]{
+		padding-left:75px;
+		color:#641800;
+	}
+	[data-note="예"]>*:nth-child(1){
+		display:inline-block;
+		width:60px; height:60px;
+		position:absolute;
+		left:0; top:27px;
+		font-size:0;
+		background-image:url('./../../[res]/icons/예.png');
+		background-size:100% 100%;
+	}
+	
+	/**================================*/
+	
+	[data-note="r-1"],
+	[data-note="r-2"],
+	[data-note="r-3"],
+	[data-note="r-4"],
+	[data-note="r-5"],
+	[data-note="r-6"],
+	[data-note="r-7"],
+	[data-note="r-8"],
+	[data-note="r-9"]{
+		font-size:45px;
+		font-weight:bold;
+		line-height:70px;
+		letter-spacing:0px;
+		
+		color:#1c1c1c;
+		padding-left:68px;
+	}
+		[data-note="r-1"]:before,
+		[data-note="r-2"]:before,
+		[data-note="r-3"]:before,
+		[data-note="r-4"]:before,
+		[data-note="r-5"]:before,
+		[data-note="r-6"]:before,
+		[data-note="r-7"]:before,
+		[data-note="r-8"]:before,
+		[data-note="r-9"]:before{
+			display:inline-block;
+			
+			width:55px; height:55px;
+			position:absolute; 
+			left:0px; top:7px;
+			
+			font-size:40px;
+			font-weight:900;
+			line-height:58px;
+			letter-spacing:0px;
+			text-align:center;
+			
+			background-color:#a788be;
+			color:#fff;
+			border-radius:100px; 
+		}
+		[data-note="r-1"]:before{content:'1';}
+		[data-note="r-2"]:before{content:'2';}
+		[data-note="r-3"]:before{content:'3';}
+		[data-note="r-4"]:before{content:'4';}
+		[data-note="r-5"]:before{content:'5';}
+		[data-note="r-6"]:before{content:'6';}
+		[data-note="r-7"]:before{content:'7';}
+		[data-note="r-8"]:before{content:'8';}
+		[data-note="r-9"]:before{content:'9';}
+		
+
+	[data-note="원"]{
+		font-size:inherit;
+		font-weight:inherit;
+		line-height:inherit;
+		color:#1c1c1c;
+		padding-left:72px;
+	}
+		[data-note="원"]>*:nth-child(1){
+			display:inline-block;
+			
+			width:58px; height:60px;
+			position:absolute; 
+			left:0px; top:7px;
+			
+			font-family:'Jalnan';
+			font-size:40px;
+			font-weight:normal;
+			line-height:66px;
+			letter-spacing:0px;
+			text-align:center;
+			
+			background-color:#894036;
+			color:#fff;
+			border-radius:100px; 
+		}
+
+	
+[data-note]>[data-note]{
+	padding-left:52px;
+}
+
+[data-style="box-yellow"]>[data-note]{
+	font-size:75px; line-height:110px;
+	font-weight:900;
+	letter-spacing:-1px;
+}
+	[data-style="box-yellow"]>[data-note]:before{
+		top:38px;
+	}
+
+/**===============
+ * 	박스
+ =================*/
+[data-balloon]{
+	display:inline-block;
+	
+	border:3px solid #a7a9ac;
+	border-radius:25px;
+	
+	background-color:#fff;
+	
+	font-family:'Map';
+	font-size:35px;
+	font-weight:normal;
+	color:#1c1c1c;
+	line-height:55px;
+	text-align:center;
+	padding:20px 30px;
+}
+	[data-balloon="설명"]{
+		margin-bottom:270px;
+	}
+	[data-balloon="설명"]:after{
+		content:'';
+		width:257px; height:242px;
+		position:absolute;
+		left:calc(50% - 10px); bottom:90px;
+		transform:translateX(-50%);
+		background-image:url('./../../[res]/chars/캐릭터 1.png');
+		background-size:100% 100%;
+		z-index: 1;
+	}
+	[data-balloon="설명"] tail{
+		display:inline-block;
+		width:34px; height:37px;
+		background-image:url('./../../[res]/bgs/bubble-tail.png');
+		background-size:100% 100%;
+		position:absolute; z-index:1;
+		left:50%; bottom:307px;
+	}
+	
+/**===============
+ * 	박스
+ =================*/	
+[data-style="설명"]{
+	display:inline-block;
+	position:relative;
+	text-align:center;
+}
+/**===============
+ * 	박스
+ =================*/
+
+[dats-style="blank"]{
+	color:transparent;
+	background-color:#fff;
+	border-radius:15px;
+}
+
+/**===============
+ * 	텍스트
+ =================*/
+[data-style="text-red"]{
+	position:relative;
+	display:inline-block;
+	padding:0px 20px;
+	background-color:#ff6803;
+	border-radius:15px;
+	
+	font-size:40px; line-height:60px;
+	letter-spacing:-1px;
+	color:#fff;
+}
+
+[data-style="text-btn"]{
+	position:relative;
+	overflow:hidden;
+	display:inline-block;
+	padding:0px 20px;
+	background-color:#f0e9d3;
+	border-radius:15px;
+	color:#000;
+	
+	font-size:60px; line-height:80px;
+	letter-spacing:-1px;
+}
+	[data-style="text-btn"].on{
+		background-color:#ff6803;
+		color:#fff;
+	}
+
+/**===============
+ * 	박스
+ =================*/
+
+[data-style="box-slide"]{
+	position:relative;
+	overflow:hidden;
+	display:table;
+	padding:0px 20px;
+	background-color:#f0e9d3;
+	border-radius:15px;
+	color:#000;
+	
+	font-size:60px; line-height:80px;
+	letter-spacing:-1px;
+	
+	margin:10px auto;
+}
+
+[data-style="box-ex"]{
+	position:relative;
+	display:table;
+	padding:20px 50px;
+	background-color:#e7e7e8;
+	border-radius:15px;
+	color:#000;
+	
+	font-size:70px; line-height:90px;
+	letter-spacing:-1px;
+	
+	margin:10px auto;
+}
+
+[data-style="box-text"]{
+	position:relative;
+	overflow:hidden;
+	display:inline-block;
+	padding:0px 20px;
+	background-color:#f0e9d3;
+	border-radius:15px;
+	color:#000;
+	
+	font-size:60px; line-height:80px;
+	letter-spacing:-1px;
+}
+	[data-style="box-text"].on{
+		background-color:#ff6803;
+		color:#fff;
+	}
+[data-style="box-quiz"]{
+	position:relative;
+	overflow:hidden;
+	background-color:#fff7c6;
+	border-radius:30px;
+	padding:20px 50px;
+	
+	width:1670px;
+	
+	font-size:75px; line-height:110px;
+	font-weight:bold;
+	letter-spacing:-1px;
+	
+	text-align:justify;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+[data-style="box-answer"]{
+	position:relative;
+	overflow:hidden;
+	background-color:#ffe5c0;
+	border-radius:30px;
+	padding:20px 50px;
+	
+	width:1670px;
+	
+	font-size:75px; line-height:110px;
+	font-weight:bold;
+	letter-spacing:-1px;
+	
+	text-align:justify;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+[data-style="box-yellow"]{
+	position:relative;
+	overflow:hidden;
+	background-color:#fef6e1;
+	border-radius:30px;
+	padding:30px 50px;
+	
+	width:1640px;
+	
+	font-size:75px; 
+	font-weight:900;
+	line-height:114px;
+	letter-spacing:-1px;
+	
+	text-align:justify;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+[data-style="box-blue"]{
+	position:relative;
+	overflow:hidden;
+	background-color:#d2eff4;
+	border-radius:30px;
+	padding:20px 50px;
+	
+	width:1670px;
+	
+	font-size:75px; line-height:110px;
+	font-weight:900;
+	letter-spacing:-1px;
+	
+	text-align:justify;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+[data-style="box-white"]{
+	position:relative;
+	overflow:hidden;
+	background-color:#fff;
+	border-radius:20px;
+	padding:20px 50px;
+	
+	width:100%;
+	
+	font-size:70px; line-height:100px;
+	font-weight:bold;
+	letter-spacing:-1px;
+	
+	text-align:justify;
+	margin-left:auto;
+	margin-right:auto;
+}
+
+[data-style="box-info"]{
+	position:absolute;
+	left:0px; top:0px;
+	clear:both;
+	float:left;
+	
+	font-size:30px;
+	line-height:62px;
+	background-color:#095fbf;
+	color:#fff;
+	width:100%; height:60px;
+	text-indent:15px;
+}
+
+[data-style="box-dashed"]{
+	display:inline-block;
+	border:8px dashed #a4ddf1;
+    border-radius:30px;
+    background-color:#fff;
+    overflow: hidden;
+}
+
+[data-style="box-hit"]{
+	display:inline-block;
+	border:5px dashed #658c94;
+	border-radius:15px;
+	background-color:#fff;
+}
+
+/**==============================
+ * 	
+ ================================*/
+ [data-design="단원 소개"]{
+	background-image:url('./../../[res]/bgs/단원 소개.jpg');
+}
+	[data-design="단원 소개"]>[data-box]{
+		position:absolute; 
+		left:323px;
+	    top:197px;
+	    width:1100px;
+	    height:533px;
+	    background-color:transparent;
+	}
+	[data-design="단원 소개"]>[data-box]>[data-title]{
+		top:50%;
+		transform:translateY(-50%);
+		text-align: center;
+		padding-left: 0px;
+	}
+
+	[data-design="단원 소개"]>[data-box]>[data-title]>*{
+		display: inline;
+		padding-left: 0px;
+	}
+
+	[data-design="단원 소개"] [data-title="①"]:before, 
+	[data-design="단원 소개"] [data-title="②"]:before, 
+	[data-design="단원 소개"] [data-title="③"]:before, 
+	[data-design="단원 소개"] [data-title="④"]:before, 
+	[data-design="단원 소개"] [data-title="⑤"]:before, 
+	[data-design="단원 소개"] [data-title="⑥"]:before, 
+	[data-design="단원 소개"] [data-title="⑦"]:before, 
+	[data-design="단원 소개"] [data-title="⑧"]:before, 
+	[data-design="단원 소개"] [data-title="⑨"]:before{
+		position: relative;
+		top: 7px;
+		display: inline-block;
+	}
+/**==============================
+ * 	
+ ================================*/
+[data-design="핵심 용어"]{
+	position:relative;
+	display:block;
+	margin-top:18px;
+	width:1622px; height:754px;
+	background-image:url('./../../[res]/bgs/핵심 용어 판.png');
+	margin-left:auto; margin-right:auto;
+}
+	[data-design="핵심 용어"] [data-skill="radio"]{
+		position:absolute; left:0px; top:38px;
+		width:100%;
+		text-align:center;
+	}
+	[data-design="핵심 용어"] [data-skill="radio"] li{
+		display:inline-block;
+		width:264px; height:134px;
+		background-size:200% 100%;
+		background-image:url('./../../[res]/btns/btn-핵심용어.png');
+		
+		font-size:80px;
+		line-height:134px;
+		color:#370000;
+	}
+		[data-design="핵심 용어"] [data-skill="radio"] li.on,
+		[data-design="핵심 용어"] [data-skill="radio"] li:hover{
+			color:#fffc00;
+			background-position-x:100%;
+		}
+		[data-design="핵심 용어"] [data-skill="radio"] li+li{
+			margin-left:40px;
+		}
+	[data-design="핵심 용어"] [data-radio-target]{
+		position: absolute;
+	    left: 70px;
+	    top: 345px;
+	    width: 1480px;
+	    height: 350px;
+	    font-size: 80px;
+	    line-height: 104px;
+	    color: #1c1c1c;
+	    text-align: justify;
+	}
+	[data-design="핵심 용어"] [data-radio-target]:before{
+		content:'';
+		width:308px; height:221px;
+		background-image:url('./../../[res]/bgs/핵심 용어 캐릭터.png');
+		position:absolute;
+		left:570px; top:80px;
+	}
+	[data-design="핵심 용어"] [data-radio-target] li{
+		position:relative; z-index:1;
+	}
+	[data-design="핵심 용어"] [data-radio-target] li>div{
+		background-color:#fff;
+		width: 1480px;
+	    height: 350px;
+		display: table-cell;
+    	vertical-align: middle;
+	}

@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="뜻">
+        	<span>판문점</span>
+        </div>
+        <!--퀴즈-->
+        <quizItem data-id="q-1" data-box="" data-ui="p:70 Fs:70 LH:100">
+            <p data-ui="w:900 D:ib">
+                <span>판문점에서 6∙25 전쟁의 정전 협정이 맺어졌다. 판문점을 통해 각국 포로와 이산가족이 오가고, 한반도의 평화와 교류, 통일 방안에 관해 논의한 </span>
+                <!--[?기능]-->
+                <assessmentItem data-response-type="?" 
+                                data-mode="" 
+                                class="">
+                    <correctResponse>남북 정상 회담</correctResponse>
+                </assessmentItem><span>이 이루어지기도 했다.</span>
+            </p>
+            <div data-ui="w:593 D:ib Ta:c">
+                <img src="./res/img-1.jpg" alt="판문점" data-ui="w:100%"/>
+                <p data-ui="mt:20 Fs:65 Fw:b">▲ 판문점</p>
+            </div>
+            <!--[퀴즈 버튼]
+            - data-skill="answer|ex|reset|answerReset|exReset"
+            -->
+            <div data-skill="answerReset" data-id="q-1" data-ui="r:0 b:-80"></div>
+        </quizItem>
+    </div>
+</body>
+</html>
+

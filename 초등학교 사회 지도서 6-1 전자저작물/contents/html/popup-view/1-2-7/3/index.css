@@ -1,0 +1,7 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-skill="mind"][data-max="4"] [data-mind-body][data-skill="tab"]>.tab-head{
+    left: -440px;
+}

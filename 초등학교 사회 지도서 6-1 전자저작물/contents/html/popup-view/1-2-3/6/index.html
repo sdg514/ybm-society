@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="뜻">
+        	<span>시민 사회의 발전</span>
+        </div>
+        <div data-skill="slide" data-ui="h:790">
+        	<div data-slide="">
+                <!--퀴즈-->
+                <quizItem data-id="q-1" data-box="" data-ui="p:70 Fs:70 LH:100 mt:100">
+                    <p>
+                        <span>자신의 의견을 자유롭게 표현하고 서로 다른 의견을 존중하는 생활 문화가 정착되었다. 또한 노동, 교육, 환경, 등 사회 공동의 문제를 해결하려는 다양한</span>
+                        <!--[?기능]-->
+                        <assessmentItem data-response-type="?" 
+                                        data-mode="" 
+                                        class="">
+                            <correctResponse>시민 단체</correctResponse>
+                        </assessmentItem><span>가 만들어졌다.</span>
+                    </p>
+
+                    <!--[퀴즈 버튼]
+                    - data-skill="answer|ex|reset|answerReset|exReset"
+                    -->
+                    <div data-skill="answerReset" data-id="q-1" data-ui="r:0 b:-80"></div>
+                </quizItem>
+            </div>
+
+            <div data-slide="">
+                <div data-ui="mt:100 Ta:c">
+                    <div data-ui="w:700 D:ib">
+                        <div data-box="설명">환경 보호 활동</div>
+                        <img src="./res/img-1.jpg" data-style="border" alt="" data-ui="w:100%"/>
+                    </div> 
+                    <div data-ui="w:700 D:ib ml:50">
+                        <div data-box="설명">어린이 교통안전을 위한 활동</div>
+                        <img src="./res/img-2.jpg" data-style="border" alt="" data-ui="w:100%"/>
+                    </div> 
+                </div>
+            </div>
+
+            <div data-slide="">
+                <div data-ui="mt:100 Ta:c">
+                    <div data-ui="w:650 D:ib">
+                        <div data-box="설명">노동자의 권리 보호 활동</div>
+                        <img src="./res/img-3.jpg" data-style="border" alt="" data-ui="w:100%"/>
+                    </div> 
+                    <div data-ui="w:720 D:ib ml:50">
+                        <div data-box="설명">사회적 약자의 권리 보장 활동</div>
+                        <img src="./res/img-4.jpg" data-style="border" alt="" data-ui="w:100%"/>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

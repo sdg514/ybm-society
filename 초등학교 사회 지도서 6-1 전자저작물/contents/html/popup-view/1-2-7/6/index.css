@@ -1,0 +1,8 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+[data-slide=""]:nth-child(1) [data-title="창의 활동"]>*:nth-child(2){
+    height: 140px;
+    line-height: 68px;
+}

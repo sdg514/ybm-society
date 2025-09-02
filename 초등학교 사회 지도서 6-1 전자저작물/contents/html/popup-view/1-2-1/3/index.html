@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="주제 열기"></div>
+        
+        <div data-box="질문">
+            <p>다음 글을 읽고 각 시기별로 서울역에서 어떤 일이 있었는지 이야기해 봅시다.</p>
+        </div>
+        
+        <div data-skill="slide" data-ui="h:660 mt:20">
+        	
+        	<div data-slide="">
+        		<!-- [영상]
+		           - [배경 이미지 꽉채울 땐 class="full" 추가]
+		        -->
+		        <div data-skill="video" 
+		             data-src="res/6-1-1-7 주제열기.mp4"
+		             data-ui="mt:20"></div>
+        	</div>
+        	
+        	<div data-slide="">
+        		
+        		<!--퀴즈-->
+		        <quizItem data-id="q-1" class="mt10">
+		        	
+		        	<!--퀴즈 버튼-->
+        			<div data-skill="exReset" data-id="q-1" data-ui="r:0 t:-80"></div>
+        			
+        			<div data-ui="mt:80">
+			            <!--[정답 일때 화면 표시]-->
+			            <feedbackItem data-box="" data-ui="Fs:65 LH:90 Fw:b">
+			            	
+			        			<div data-note="dot">
+			        				<span>*</span>
+				        			<p>1968년에는 농촌에서 서울로 일하러 온 사람들이 많았습니다.</p>
+				        		</div>
+
+								<div data-note="dot">
+			        				<span>*</span>
+				        			<p>1987년에는 서울역 주변에서 민주화를 요구하는 시위가 일어났습니다.</p>
+				        		</div>
+
+								<div data-note="dot">
+			        				<span>*</span>
+				        			<p>1990년대에 빠른 교통수단이 많이 생겨났습니다.</p>
+				        		</div>
+			            </feedbackItem>
+		            </div>
+		        </quizItem>
+        	</div>
+        </div>
+        
+    </div>
+</body>
+</html>
+

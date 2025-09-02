@@ -1,0 +1,47 @@
+#popup-view{
+	position:relative;
+	width:1734px; height:984px;
+}
+
+#popup-view .link-view{
+	display:table;
+	width:100%;
+}
+
+#popup-view .link-view>[data-icon]{
+	width:302px; height:286px;
+	display:table;
+	margin:0px auto;
+	background-image:url('res/icon-doc.png');
+	margin-top:240px;
+}
+	#popup-view .link-view>[data-icon="web"]{
+		background-image:url('res/icon-web.png');
+	}
+#popup-view .link-view>[data-btn]{
+	width:233px; height:82px;
+	display:table;
+	margin:0px auto;
+	background-image:url('res/btn-open.png');
+	margin-top:20px;
+}
+	
+#popup-view .link-view>.note{
+	display:table;
+	margin:0px auto;
+	margin-top:20px;
+	width:100%;
+	text-align:center;
+}
+	#popup-view .link-view>.note>p{
+		display:inline-block;
+		
+		background-color:#eeeef6;
+		border-radius:100px;
+		color:#000;
+		
+		font-size:25px; font-weight:bold;
+		line-height:82px;
+		padding:0px 50px;
+		
+	}

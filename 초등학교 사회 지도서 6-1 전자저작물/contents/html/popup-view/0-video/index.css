@@ -1,0 +1,13 @@
+#popup-view{
+	position:relative;
+	width:1734px; height:984px;
+	background-image:url('res/bg.jpg');
+}
+
+#video{
+	position:absolute;
+	width:1634px; height:894px;
+	left:50px; top:45px;
+	overflow:hidden;
+	border-radius: 20px;
+}

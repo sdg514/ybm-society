@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+    	
+        <!--주제-->
+        <div data-subject="해 보기"></div>
+        
+        <!--퀴즈-->
+        <div data-box="" data-ui="Fs:48 LH:50">
+        	
+        	<p>평화 통일된 우리나라의 모습을 상상해 보고 빈칸에 들어갈 알맞은 말을 써 봅시다.</p>
+        	
+        </div>
+        
+        <div data-ui="P:r mt:10">
+        	
+        	<div data-ui="P:r ml:550">
+        		
+        		<img src="res/img-1.png" data-ui="w:645"/>
+				<div data-skill="popup" 
+					data-mode="zoom" 
+					data-src="res/img-1.png"
+					data-ui="x:0 y:0">
+				</div>
+        		<!--[라디오 기능]
+		           -보여질 대상이 있을 경우 data-radio-target 생성 후 data-id로 연결
+		           -[data-radio]속성으로 아이템 구분
+		          -->
+		        <ul data-skill="radio" data-id="r-1" data-ui="P:a x:0 y:0">
+		            <li data-radio="손가락" data-ui="P:a x:118 y:40"></li>
+		            <li data-radio="손가락" data-ui="P:a x:495 y:205"></li>
+		            <li data-radio="손가락" data-ui="P:a x:105 y:188"></li>
+		        </ul>
+        	</div>
+	        
+	        <!--[라디오 기능 타겟]-->
+	        <ul data-radio-target="r-1"  data-ui="P:a x:0 y:0">
+	        	
+	            <li data-radio="" data-ui="w:1742 h:720 BGc:#fff">
+	            	<div data-btn="radio-close" data-ui="r:50 y:30">닫기</div>
+	            	
+					<div data-ui="Ta:c">
+	            		<img src="res/img-pop-1.png" data-ui="h:500 mt:50" />
+						<img src="res/img-pop-1-1.png" data-ui="h:500 mt:50 ml:50" />
+					</div>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-1" data-ui="r:50 b:60"></div>
+	            	<!--퀴즈-->
+			        <quizItem data-id="q-1" data-ui="P:a x:320 y:80">
+						<!--
+						  - [입력 기능]
+						  - data-mode="default(매칭)|cross(교차)|include(포함)"
+						  - 정답이 여러개일 경우 answer 안에 "정답1,정답2"와 같이 , 를 사용한다.
+						  - 단답형 일 경우 data-style="word" 추가 및 width 값 필수
+						-->	
+						<assessmentItem data-response-type="essay" 
+										data-etc="essay"
+										data-ui="D:ib w:670 Fs:65 LH:100">
+							<itemBody>
+								<textarea data-ui="h:420 P:r y:18"></textarea>
+							</itemBody>
+							
+							<correctResponse>
+								<answer data-ui="h:400 Fc:#641800 P:r y:26">남한의 발전된 기술과 자본, 북한의 자원과 노동력을 동원해 산업을 발전시킬 수 있어요.</answer>
+							</correctResponse>
+						</assessmentItem>
+						
+					</quizItem>
+	            </li>
+                <li data-radio="" data-ui="w:1742 h:720 BGc:#fff">
+	            	<div data-btn="radio-close" data-ui="r:50 y:30">닫기</div>
+	            	
+	            	<div data-ui="Ta:c">
+	            		<img src="res/img-pop-2.png" data-ui="h:500 mt:50" />
+						<img src="res/img-pop-2-1.png" data-ui="h:500 mt:50 ml:50" />
+					</div>
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-2" data-ui="r:50 b:60"></div>
+	            	<!--퀴즈-->
+			        <quizItem data-id="q-2" data-ui="P:a x:330 y:80">
+						<!--
+						  - [입력 기능]
+						  - data-mode="default(매칭)|cross(교차)|include(포함)"
+						  - 정답이 여러개일 경우 answer 안에 "정답1,정답2"와 같이 , 를 사용한다.
+						  - 단답형 일 경우 data-style="word" 추가 및 width 값 필수
+						-->	
+						<assessmentItem data-response-type="essay" 
+										data-etc="essay"
+										data-ui="D:ib w:660 h:440 Fs:65 LH:100">
+							<itemBody>
+								<textarea data-ui="h:420 P:r y:18"></textarea>
+							</itemBody>
+							
+							<correctResponse>
+								<answer data-ui="h:400 Fc:#641800 P:r y:26">시베리아와 만주를 횡단하는 열차를 타고 여행을 갈 수 있어요.</answer>
+							</correctResponse>
+						</assessmentItem>
+						
+					</quizItem>
+	            </li>
+				<li data-radio="" data-ui="w:1742 h:720 BGc:#fff">
+	            	<div data-btn="radio-close" data-ui="r:50 y:30">닫기</div>
+	            	
+	            	<div data-ui="Ta:c">
+	            		<img src="res/img-pop-3.png" data-ui="h:500 mt:50" />
+						<img src="res/img-pop-3-1.png" data-ui="h:500 mt:50 ml:50" />
+					</div>
+
+					<!--퀴즈 버튼-->
+					<div data-skill="exReset" data-id="q-3" data-ui="r:50 b:60"></div>
+	            	<!--퀴즈-->
+			        <quizItem data-id="q-3" data-ui="P:a x:330 y:80">
+						<!--
+						  - [입력 기능]
+						  - data-mode="default(매칭)|cross(교차)|include(포함)"
+						  - 정답이 여러개일 경우 answer 안에 "정답1,정답2"와 같이 , 를 사용한다.
+						  - 단답형 일 경우 data-style="word" 추가 및 width 값 필수
+						-->	
+						<assessmentItem data-response-type="essay" 
+										data-etc="essay"
+										data-ui="D:ib w:660 h:440 Fs:65 LH:100">
+							<itemBody>
+								<textarea data-ui="h:420 P:r y:18"></textarea>
+							</itemBody>
+							
+							<correctResponse>
+								<answer data-ui="h:400 Fc:#641800 P:r y:26">고구려와 발해의 유적을 볼 수 있어요.</answer>
+							</correctResponse>
+						</assessmentItem>
+						
+					</quizItem>
+	            </li>
+            </ul>
+        </div>
+    </div>
+    
+</body>
+</html>
+

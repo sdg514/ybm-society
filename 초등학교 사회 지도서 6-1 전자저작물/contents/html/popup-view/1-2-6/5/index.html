@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="배운 내용 정리하기"></div>
+        
+        <div data-title="2.">
+            <p>오늘날 도시와 농촌의 모습을 보고 산업화에 따라 생활 모습이 어떻게 변화했는지 써 봅시다.</p>
+        </div>
+        
+        <div data-ui="P:r mt:30 ml:50">
+        	
+        	<div data-ui="P:r D:ib mt:150">
+        		<img src="res/img-1.png"  data-ui="w:800"/>
+        	</div>
+        	
+        	<div data-ui="P:r D:ib ml:25 t:80">
+        		
+        		<img src="res/bg-note.png"  data-ui="w:800"/>
+        		
+    			<quizItem data-id="q-1" data-ui="P:a x:15 y:-9">
+    				
+        			<div data-skill="exReset" data-id="q-1" data-ui="r:0 t:-85"></div>
+			        <!--
+		              - [입력 기능]
+		              - data-mode="default(매칭)|cross(교차)|include(포함)"
+		              - 정답이 여러개일 경우 answer 안에 "정답1,정답2"와 같이 , 를 사용한다.
+		              - 단답형 일 경우 data-style="word" 추가 및 width 값 필수
+		            -->	
+	        		<assessmentItem data-response-type="essay" 
+		                            data-etc="essay"
+		                            data-ui="D:ib w:800 h:502 Fs:65 LH:100">
+		                <itemBody>
+		                	<textarea data-ui="px:45"></textarea>
+		                </itemBody>
+		                
+		                <feedbackItem data-ui="px:45">
+		                    <answer>
+		                    	도시로 인구가 모여들고 농촌의 인구가 부족해졌습니다.
+		                    </answer>
+		                </feedbackItem>
+		            </assessmentItem>
+            		
+        		</quizItem>
+        			
+        		
+        	</div>
+        </div>
+        
+    </div>
+</body>
+</html>
+

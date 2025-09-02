@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script>
+</head>
+
+<body>
+    <div id="popup-view">
+        <!--주제-->
+        <div data-subject="뜻">
+        	<span>5∙18 민주화 운동</span>
+        </div>
+        <div data-skill="slide" data-type="simple" data-ui="h:670 mt:10">
+        	<div data-slide="">
+                <!--퀴즈-->
+                <quizItem data-id="q-1">
+                    <!--잠깐 버튼-->
+            <div data-skill="popup" data-id="m-1" data-style="moment" data-ui="r:0 t:-120">잠깐</div>
+                    <p data-box="" data-ui="Fs:70 LH:100 Ta:c LS:-3 px:30">
+                        <span>박정희와 일부 군인들이</span>
+                        <!--[?기능]-->
+                        <assessmentItem data-response-type="?" 
+                                        data-mode="" 
+                                        class="">
+                            <correctResponse>군사 정변</correctResponse>
+                        </assessmentItem><span>으로 정권을 장악함.</span>
+                    </p>
+
+                    <p data-ui="Ta:c my:5"><img src="./res/arrow.png" alt="화살표" data-ui="w:70"/></p>
+
+                    <p data-box="" data-ui="Fs:70 LH:100 Ta:c">
+                        <span>시민들의 민주화 요구 시위가 일어남.</span>
+                    </p>
+
+                    <p data-ui="Ta:c my:5"><img src="./res/arrow.png" alt="화살표" data-ui="w:70"/></p>
+
+                    <p data-box="" data-ui="Fs:70 LH:100 Ta:c px:30 LS:-4">
+                        <span>박정희 사망 이후 전두환과 일부 군인들이 정권을 장악함.</span>
+                    </p>
+
+                    <p data-ui="Ta:c my:5"><img src="./res/arrow.png" alt="화살표" data-ui="w:70"/></p>
+                    <!--[퀴즈 버튼]
+                    - data-skill="answer|ex|reset|answerReset|exReset"
+                    -->
+                    <div data-skill="answerReset" data-id="q-1" data-ui="r:0 b:-80"></div>
+                </quizItem>
+            </div>
+
+            <div data-slide="">
+                <!--퀴즈-->
+                <quizItem data-id="q-2">
+                    <p data-box="" data-ui="Fs:70 LH:100 Ta:c">
+                        <span>시민들의 전국적인 민주화 요구 시위가 일어남.</span>
+                    </p>
+
+                    <p data-ui="Ta:c my:5"><img src="./res/arrow.png" alt="화살표" data-ui="w:70"/></p>
+
+                    <p data-box="" data-ui="Fs:70 LH:100 Ta:c">
+                        <span>전두환 정부가 </span>
+                        <!--[?기능]-->
+                        <assessmentItem data-response-type="?" 
+                                        data-mode="" 
+                                        class="">
+                            <correctResponse>비상계엄</correctResponse>
+                        </assessmentItem><span>을 선포함.</span>
+                    </p>
+
+                    <p data-ui="Ta:c my:5"><img src="./res/arrow.png" alt="화살표" data-ui="w:70"/></p>
+
+                    <p data-box="" data-ui="Fs:70 LH:100 Ta:c LS:-2.5">
+                        <!--[?기능]-->
+                        <assessmentItem data-response-type="?" 
+                                        data-mode="" 
+                                        class="">
+                            <correctResponse>광주</correctResponse>
+                        </assessmentItem><span>에서 일어난 시위에 계엄군을 투입해 폭력적으로 진압함.</span>
+                    </p>
+                    <!--[퀴즈 버튼]
+                    - data-skill="answer|ex|reset|answerReset|exReset"
+                    -->
+                    <div data-skill="answerReset" data-id="q-2" data-ui="r:0 b:-80"></div>
+                </quizItem>
+            </div>
+        </div>
+    </div>
+
+    <!--잠깐뷰-->
+    <div data-popup="m-1" data-style="moment">
+        <div>
+            <p>직선제는 국민이 직접 대표를 뽑는 선거 제도이고, 간선제는 선거할 사람을 따로 뽑아 이들이 대표를 뽑는 선거 제도예요.</p>
+        </div>
+    </div>
+</body>
+</html>
+

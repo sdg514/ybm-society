@@ -1,0 +1,13 @@
+/* 1877 * 833 */
+#popup-view{}
+
+
+
+[data-popup][data-style="moment"]>.popup-body>.popup-list{
+    top: 205px;
+}
+
+
+[data-response-type="?"]>itemBody:after{
+    top: 50px;
+}
